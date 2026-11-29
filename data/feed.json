@@ -1,11 +1,74 @@
 [
   {
+    "id": "pitchfork-https://pitchfork.com/story/the-beach-boys-mike-love-dies-at-85/",
+    "source": "pitchfork",
+    "title": "The Beach Boys’ Mike Love Dies at 85",
+    "url": "https://pitchfork.com/story/the-beach-boys-mike-love-dies-at-85/",
+    "publishedAt": "2026-11-29T04:48:23.000Z",
+    "summary": "A co-founder of the legendary group, Love’s relationship with his bandmates remained contentious for decades",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/",
+    "source": "billboard",
+    "title": "Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85",
+    "url": "https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/",
+    "publishedAt": "2026-11-29T04:36:26.000Z",
+    "summary": "The sole surviving member of the band's founding Wilson family had been touring with the group just last month before his death.",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
+    "source": "rolling-stone",
+    "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
+    "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-dead-obituary-203476/",
+    "publishedAt": "2026-11-29T04:20:04.000Z",
+    "summary": "Musician helped define the group’s sublime vocal mix and co-wrote many of its most enduring songs",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
+    "source": "billboard",
+    "title": "KATSEYE Postpones Mexico City Concert Due to Illness",
+    "url": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
+    "publishedAt": "2026-11-29T02:51:18.000Z",
+    "summary": "The news comes just weeks after the group called off three other shows on the North American leg of their tour, after Megan suffered a concussion.",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/devo-macys-thanksgiving-day-parade-whip-it-1235665564/",
+    "source": "rolling-stone",
+    "title": "Riding Along With Devo at Macy’s 100th Thanksgiving Day Parade",
+    "url": "https://www.rollingstone.com/music/music-news/devo-macys-thanksgiving-day-parade-whip-it-1235665564/",
+    "publishedAt": "2026-11-28T23:36:14.000Z",
+    "summary": "Mark Mothersbaugh and Gerald Casale look back on the band's early New York days, the enduring appeal of “Whip It,” and a holiday appearance they never expected",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/awards/dolly-parton-jolene-soul-train-awards-sister-stella-1236390540/",
+    "source": "billboard",
+    "title": "Dolly Parton’s Sister Reacts to ‘Jolene’ Duet From 2026 Soul Train Awards",
+    "url": "https://www.billboard.com/music/awards/dolly-parton-jolene-soul-train-awards-sister-stella-1236390540/",
+    "publishedAt": "2026-11-28T23:14:52.000Z",
+    "summary": "\"If you’re gonna do something do it with your whole heart and both titties,\" Stella Parton wrote, raving about Mickey Guyton and Brittney Spencer's performance in tribute to the country icon.",
+    "image": null
+  },
+  {
     "id": "billboard-https://www.billboard.com/culture/product-recommendations/nintendo-switch-sale-walmart-deals-1235437178/",
     "source": "billboard",
     "title": "The Nintendo Switch 2 Is Marked Down Online Ahead of the Holidays With This Black Friday Deal",
     "url": "https://www.billboard.com/culture/product-recommendations/nintendo-switch-sale-walmart-deals-1235437178/",
     "publishedAt": "2026-11-28T22:51:54.000Z",
     "summary": "Here's how to score a rare $50 discount on the newest Switch console.",
+    "image": null
+  },
+  {
+    "id": "loudwire-https://loudwire.com/suicide-silence-chris-garza-exits-band-mid-tour-statement/",
+    "source": "loudwire",
+    "title": "Suicide Silence Guitarist Exits Band Mid-Tour - See Statement",
+    "url": "https://loudwire.com/suicide-silence-chris-garza-exits-band-mid-tour-statement/",
+    "publishedAt": "2026-11-28T21:58:40.000Z",
+    "summary": "The band's co-founding guitarist and popular podcaster shared his reasons for abruptly leaving the band. Continue reading…",
     "image": null
   },
   {
@@ -180,33 +243,6 @@
     "image": null
   },
   {
-    "id": "billboard-https://www.billboard.com/music/rock/the-killers-dave-keuning-stroke-recovery-instagram-1236390473/",
-    "source": "billboard",
-    "title": "The Killers’ Dave Keuning Says He Survived a Major Stroke: ‘By Some Miracle I Am Fine’",
-    "url": "https://www.billboard.com/music/rock/the-killers-dave-keuning-stroke-recovery-instagram-1236390473/",
-    "publishedAt": "2026-11-28T06:32:29.000Z",
-    "summary": "The guitarist says doctors gave him a 40% chance of survival — and that the first thing he checked after surgery was whether he could still play.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/pop/olivia-rodrigo-miss-this-christmas-amazon-music-1236390458/",
-    "source": "billboard",
-    "title": "Olivia Rodrigo Shares Second Holiday Song ‘Miss This Christmas’ on Amazon Music",
-    "url": "https://www.billboard.com/music/pop/olivia-rodrigo-miss-this-christmas-amazon-music-1236390458/",
-    "publishedAt": "2026-11-28T00:41:10.000Z",
-    "summary": "The new track follows the pop star’s debut holiday song, “Take Me Home (4 Christmas).”",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/culture/product-recommendations/watch-brandy-christmas-everyday-married-and-bright-lifetime-online-1236390444/",
-    "source": "billboard",
-    "title": "Brandy Returns in ‘Christmas Everyday: Married and Bright’ — Stream Lifetime Holiday Movie Online Free Here",
-    "url": "https://www.billboard.com/culture/product-recommendations/watch-brandy-christmas-everyday-married-and-bright-lifetime-online-1236390444/",
-    "publishedAt": "2026-11-27T23:48:51.000Z",
-    "summary": "Premiering Nov. 28, the new film is a follow-up to last year's holiday hit, Christmas Everyday.",
-    "image": null
-  },
-  {
     "id": "nme-https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSTdmQk9fNjI2VGt4LXA2eXlNOEZpaF90a1k2czlnaUtNRDBPUGZPTmV6MHRzY1BKQjFBNDdBOEJ2bHotNzd4MkFQMjhKaVp3Rm16aHJMNWxXVWVHaEFrblA0V1U5em5OcldkbVkta196eXFaWkhhbkxaaEZDR09xa1lmQmxDYkdnWVlRYnZONlBwYkxnc0MxVXowSlRWN2hVcGM5cEdxMU52UVBOMi1tZWVqaXpUQzF2V0YzN1I3UUM5em1PTW5Sc3ZQRVlNazBIQm4wM1hFRmpYVENLc1pzWGNadHJPaGNJYUtLMjB1dkNqZzJBM3NiWEVESVo?oc=5",
     "source": "nme",
     "title": "Courtney Love pays tribute to Kurt Cobain's ex-girlfriend and \"unsung hero of Nirvana\" Tracy Marander as she battles terminal cancer - NME",
@@ -261,15 +297,6 @@
     "image": null
   },
   {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-features/glee-reboot-music-business-trends-1235661911/",
-    "source": "rolling-stone",
-    "title": "How ‘Glee’ Changed the Music Industry",
-    "url": "https://www.rollingstone.com/music/music-features/glee-reboot-music-business-trends-1235661911/",
-    "publishedAt": "2026-11-27T16:00:00.000Z",
-    "summary": "With the series confirmed for a reboot, a look at how its initial run impacted the charts",
-    "image": null
-  },
-  {
     "id": "pitchfork-https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
     "source": "pitchfork",
     "title": "The Killers’ Dave Keuning Survived a “Major Stroke” This Month",
@@ -285,15 +312,6 @@
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkd3ZUtKb2xpZkowSTlGRWo2Y0xESE1FUi1xR05TM2ZwWm8zZXJ4a1h0YThaZUNuT3FXOHpTaEo2dkRibHNEOUJFMm8xSUtiamRkRG5ERGhQNl9yUzVDOHRxeUdsdkVZdjYyb2N2dHRPWlV0bU1jVlA1YmIzV3hXcWJ4azVzb3lLa0l1aXJhSFAxTDZQ?oc=5",
     "publishedAt": "2026-11-27T15:50:14.000Z",
     "summary": "Serge Pizzorno's Soundtrack Of My Life: Oasis, Aphex Twin NME",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-features/feid-snoop-dogg-dangelo-songs-you-need-to-know-this-week-1235664989/",
-    "source": "rolling-stone",
-    "title": "Feid, Snoop Dogg, D’Angelo, and All the Songs You Need to Know This Week",
-    "url": "https://www.rollingstone.com/music/music-features/feid-snoop-dogg-dangelo-songs-you-need-to-know-this-week-1235664989/",
-    "publishedAt": "2026-11-27T15:46:02.000Z",
-    "summary": "Looking for the week’s best new music? Check out our Songs You Need to Know playlist",
     "image": null
   },
   {
@@ -594,15 +612,6 @@
     "image": null
   },
   {
-    "id": "loudwire-https://loudwire.com/black-dahlia-murder-welcome-back-brandon-ellis/",
-    "source": "loudwire",
-    "title": "The Black Dahlia Murder Welcome Back Familiar Face",
-    "url": "https://loudwire.com/black-dahlia-murder-welcome-back-brandon-ellis/",
-    "publishedAt": "2026-11-25T15:07:31.000Z",
-    "summary": "A year and a half after his exit, guitarist Brandon Ellis has returned to The Black Dahlia Murder. Continue reading…",
-    "image": null
-  },
-  {
     "id": "pitchfork-https://pitchfork.com/story/erykah-badu-does-breezy-salutes-elton-john-on-fallon/",
     "source": "pitchfork",
     "title": "Erykah Badu Does “Breezy,” Salutes Elton John on Fallon",
@@ -639,15 +648,6 @@
     "image": null
   },
   {
-    "id": "pitchfork-https://pitchfork.com/story/ninajirachi-drops-i-love-my-computer-remix-album/",
-    "source": "pitchfork",
-    "title": "Ninajirachi Drops I Love My Computer Remix Album",
-    "url": "https://pitchfork.com/story/ninajirachi-drops-i-love-my-computer-remix-album/",
-    "publishedAt": "2026-11-24T23:06:25.000Z",
-    "summary": "Wet Leg, Mallrat, Genesis Owusu, and more lend their hands to I Love My Computer, All My Friends Are Inside It",
-    "image": null
-  },
-  {
     "id": "louder-than-war-https://louderthanwar.com/stewart-lee-vs-the-man-wulf-coventry-belgrade-theatre-live-review/",
     "source": "louder-than-war",
     "title": "Stewart Lee Vs The Man-Wulf – Coventry, Belgrade Theatre – Live Review",
@@ -663,6 +663,15 @@
     "url": "https://louderthanwar.com/for-vini-the-music-the-durutti-column-manchester-albert-hall-live-review/",
     "publishedAt": "2026-11-24T18:31:18.000Z",
     "summary": "For Vini: The Music/The Durutti Column The Albert Hall, Manchester, Thursday 19th November. We find ourselves in the body of the Albert Hall in Manchester to witness something quite special, the ‘tribute’ concert, For Vini; The Music/The Durutti Column. An astonishing guitarist, Reilly cut his teeth on the Manchester punk scene in Ed Banger and […] The post For Vini: The Music/The Durutti Column – Manchester, Albert Hall – Live Review appeared first on Louder Than War.",
+    "image": null
+  },
+  {
+    "id": "kerrang-https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVjAyRm1ybnU0bW81NG0xNGxiSmc0dTc0SGRsdEhWNmpxTUZnMDc4b2VQckthX05WajBEa0RTcGlVWTU4N3ZOM1RwX19Bd0VXUGJGa0hvMkpMbTM5Z0JBUFhVWFY1MkhkZHR0UU9mNml1d1p3VjhkZmFIbUZNUlczTk4wd1dRY1drM0tXb0hoMVVoQ0MwS1dQd1VZTFBsZzRUMk9QYTV0SjRaazg0WHB0dmdrQVNkd2V1NmpKdHFDQ3Z3X2NKRExXNnhyNk5xa0UxcFZTVHgzQjVqZ2M2N1pWTWRkeVlybm9adGNDcUd3?oc=5",
+    "source": "kerrang",
+    "title": "twenty one pilots to celebrate Clancy and Breach with new live album, Supercycle - Kerrang!",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVjAyRm1ybnU0bW81NG0xNGxiSmc0dTc0SGRsdEhWNmpxTUZnMDc4b2VQckthX05WajBEa0RTcGlVWTU4N3ZOM1RwX19Bd0VXUGJGa0hvMkpMbTM5Z0JBUFhVWFY1MkhkZHR0UU9mNml1d1p3VjhkZmFIbUZNUlczTk4wd1dRY1drM0tXb0hoMVVoQ0MwS1dQd1VZTFBsZzRUMk9QYTV0SjRaazg0WHB0dmdrQVNkd2V1NmpKdHFDQ3Z3X2NKRExXNnhyNk5xa0UxcFZTVHgzQjVqZ2M2N1pWTWRkeVlybm9adGNDcUd3?oc=5",
+    "publishedAt": "2026-11-24T17:56:01.000Z",
+    "summary": "twenty one pilots to celebrate Clancy and Breach with new live album, Supercycle Kerrang!",
     "image": null
   },
   {
@@ -708,15 +717,6 @@
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pb1AwSEVHdWVSWDBiMEhQN0lXN3h5cEVKVHRZcEsxdmJ0QXVDYmZySFdLRlNwck5EUEFUb255bWxCanlyVVlJSHAwdElvZy1IcUNaYTg3VllmU3ZjVjhybmc0SW0tUXlnVlRZemRmdUNnUQ?oc=5",
     "publishedAt": "2026-11-23T15:25:41.000Z",
     "summary": "Album review: Peeling Flesh – Peeling Flesh Kerrang!",
-    "image": null
-  },
-  {
-    "id": "kerrang-https://news.google.com/rss/articles/CBMifEFVX3lxTFBEVHVZTkZyTlgzaU5NYXlHcTBHRjM0Mnh3czMwVUdWT093blB6X0dVLTZBVkVZY2o0emhjOU04S3ZGMXYxdkxQWXQ2SElDbTZEZE1NdmFsU3M0MmRJVU5qTEo5UFFNOHZFV21PdHJGSllrLV91dloxRndqSk0?oc=5",
-    "source": "kerrang",
-    "title": "Hellripper announce UK and Ireland tour for 2027 - Kerrang!",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEVHVZTkZyTlgzaU5NYXlHcTBHRjM0Mnh3czMwVUdWT093blB6X0dVLTZBVkVZY2o0emhjOU04S3ZGMXYxdkxQWXQ2SElDbTZEZE1NdmFsU3M0MmRJVU5qTEo5UFFNOHZFV21PdHJGSllrLV91dloxRndqSk0?oc=5",
-    "publishedAt": "2026-11-23T12:05:41.000Z",
-    "summary": "Hellripper announce UK and Ireland tour for 2027 Kerrang!",
     "image": null
   }
 ]
