@@ -1,5 +1,41 @@
 [
   {
+    "id": "billboard-https://www.billboard.com/music/concerts/bassinthegrass-2027-lineup-veronicas-amy-shark-violent-soho-1236390715/",
+    "source": "billboard",
+    "title": "The Veronicas, Amy Shark and Violent Soho Lead BASSINTHEGRASS 2027 Lineup",
+    "url": "https://www.billboard.com/music/concerts/bassinthegrass-2027-lineup-veronicas-amy-shark-violent-soho-1236390715/",
+    "publishedAt": "2026-11-30T01:59:18.000Z",
+    "summary": "Australia’s northernmost major festival returns to Darwin’s Mindil Beach for a 24th year, with U.K. house producer Patrick Topping among the international bookings.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/pop/jessie-ware-james-norton-o2-arena-ride-superbloom-1236390710/",
+    "source": "billboard",
+    "title": "Jessie Ware Brings James Norton Onstage at Her Biggest-Ever Show to Recreate the ‘Ride’ Video",
+    "url": "https://www.billboard.com/music/pop/jessie-ware-james-norton-o2-arena-ride-superbloom-1236390710/",
+    "publishedAt": "2026-11-30T01:34:55.000Z",
+    "summary": "The actor reprised his cowboy role from the single’s video at London’s O2 Arena, the largest headline date of Ware’s career.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/music-news/donald-trump-mike-love-death-beach-boys-1236390696/",
+    "source": "billboard",
+    "title": "Donald Trump Reacts to ‘Good Friend’ Mike Love’s Death",
+    "url": "https://www.billboard.com/music/music-news/donald-trump-mike-love-death-beach-boys-1236390696/",
+    "publishedAt": "2026-11-30T00:48:58.000Z",
+    "summary": "The U.S. president paid tribute to the late Beach Boys member in a statement posted on his Truth Social platform.",
+    "image": null
+  },
+  {
+    "id": "pitchfork-https://pitchfork.com/story/gta-vi-becomes-first-video-game-soundtrack-to-hit-no-1-on-billboard-chart/",
+    "source": "pitchfork",
+    "title": "GTA VI Becomes First Video Game Soundtrack to Hit No. 1 on Billboard Chart",
+    "url": "https://pitchfork.com/story/gta-vi-becomes-first-video-game-soundtrack-to-hit-no-1-on-billboard-chart/",
+    "publishedAt": "2026-11-30T00:38:09.000Z",
+    "summary": "Grand Theft Auto VI: The Album earned the biggest week for a multi-artist soundtrack since A Star Is Born",
+    "image": null
+  },
+  {
     "id": "rolling-stone-https://www.rollingstone.com/music/music-news/gta-vi-soundtrack-number-one-billboard-200-chart-1235663951/",
     "source": "rolling-stone",
     "title": "‘GTA VI’ Is Officially the Biggest Video Game Soundtrack Ever",
@@ -162,6 +198,15 @@
     "image": null
   },
   {
+    "id": "nme-https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkExWEg3bloya0pLZGVSeEU2cUwxUjk0SHAtdzQ2MV9DWS1ZcFJDNnpaaU52Tnl4Z29ManF6R2FMV1JuTjROdWNYMklYR2E5QmxLa3VvUGtvUUVJVE9obGJDUXBwODRNUUd0d2FNYVRrZlRoVWZ3M25La2hxX2ZPS2lHUXBWOFhKbC1HeWFCczh1MXRNV1pLOE9yQ01XTWdFWEVEVg?oc=5",
+    "source": "nme",
+    "title": "Metallica may start writing new music “pretty soon”, teases Robert Trujillo: “It feels right” - NME",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkExWEg3bloya0pLZGVSeEU2cUwxUjk0SHAtdzQ2MV9DWS1ZcFJDNnpaaU52Tnl4Z29ManF6R2FMV1JuTjROdWNYMklYR2E5QmxLa3VvUGtvUUVJVE9obGJDUXBwODRNUUd0d2FNYVRrZlRoVWZ3M25La2hxX2ZPS2lHUXBWOFhKbC1HeWFCczh1MXRNV1pLOE9yQ01XTWdFWEVEVg?oc=5",
+    "publishedAt": "2026-11-29T10:37:09.000Z",
+    "summary": "Metallica may start writing new music “pretty soon”, teases Robert Trujillo: “It feels right” NME",
+    "image": null
+  },
+  {
     "id": "nme-https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaDFsVmJaWlN3TGp5SXRDbjVoUGF1NWpEbTJuaWFCcFdrd2lmdFNLazEzV2ppZV9HRUdsWkFfS2NVTTJxbTJkdnhrWWFwTVcxZFRIeV9LUnRsSVBITmpKUjR2dWY4WHh4cHo3Z3VTZUtoWTY1amVnS01kdFVaUGE1SlMtSzlZdlZEYjQzd0JESlpQWkdHeVFYbkxsZzhHcEI0aFRCV243ai1vcDhobUU5OVNnMlMyVGRqRzdZdjBlYU1DM2VPYkJOUGQ5dldBc25zMnZXVHJIdw?oc=5",
     "source": "nme",
     "title": "Peter Hook & The Light announce 2027 UK tour playing Joy Division's ‘Unknown Pleasures’ and ‘Closer’ in full - NME",
@@ -261,39 +306,12 @@
     "image": null
   },
   {
-    "id": "billboard-https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
-    "source": "billboard",
-    "title": "KATSEYE Postpones Mexico City Concert Due to Illness",
-    "url": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
-    "publishedAt": "2026-11-29T02:51:18.000Z",
-    "summary": "The news comes just weeks after the group called off three other shows on the North American leg of their tour, after Megan suffered a concussion.",
-    "image": null
-  },
-  {
     "id": "louder-than-war-https://louderthanwar.com/aaak-aaak-buildingscape-beats-manchesters-industrial-pulse-returns/",
     "source": "louder-than-war",
     "title": "AAAK ‘AAAK:  Buildingscape Beats  — Manchester’s industrial pulse returns",
     "url": "https://louderthanwar.com/aaak-aaak-buildingscape-beats-manchesters-industrial-pulse-returns/",
     "publishedAt": "2026-11-28T23:30:41.000Z",
     "summary": "AAAk industrial dance ninjas The post AAAK ‘AAAK: Buildingscape Beats — Manchester’s industrial pulse returns appeared first on Louder Than War.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/awards/dolly-parton-jolene-soul-train-awards-sister-stella-1236390540/",
-    "source": "billboard",
-    "title": "Dolly Parton’s Sister Reacts to ‘Jolene’ Duet From 2026 Soul Train Awards",
-    "url": "https://www.billboard.com/music/awards/dolly-parton-jolene-soul-train-awards-sister-stella-1236390540/",
-    "publishedAt": "2026-11-28T23:14:52.000Z",
-    "summary": "\"If you’re gonna do something do it with your whole heart and both titties,\" Stella Parton wrote, raving about Mickey Guyton and Brittney Spencer's performance in tribute to the country icon.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/culture/product-recommendations/nintendo-switch-sale-walmart-deals-1235437178/",
-    "source": "billboard",
-    "title": "The Nintendo Switch 2 Is Marked Down Online Ahead of the Holidays With This Black Friday Deal",
-    "url": "https://www.billboard.com/culture/product-recommendations/nintendo-switch-sale-walmart-deals-1235437178/",
-    "publishedAt": "2026-11-28T22:51:54.000Z",
-    "summary": "Here's how to score a rare $50 discount on the newest Switch console.",
     "image": null
   },
   {
@@ -438,15 +456,6 @@
     "url": "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
     "publishedAt": "2026-11-27T15:58:32.000Z",
     "summary": "The group’s co-founding guitarist says doctors gave him a “40% chance of survival”",
-    "image": null
-  },
-  {
-    "id": "nme-https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkd3ZUtKb2xpZkowSTlGRWo2Y0xESE1FUi1xR05TM2ZwWm8zZXJ4a1h0YThaZUNuT3FXOHpTaEo2dkRibHNEOUJFMm8xSUtiamRkRG5ERGhQNl9yUzVDOHRxeUdsdkVZdjYyb2N2dHRPWlV0bU1jVlA1YmIzV3hXcWJ4azVzb3lLa0l1aXJhSFAxTDZQ?oc=5",
-    "source": "nme",
-    "title": "Serge Pizzorno's Soundtrack Of My Life: Oasis, Aphex Twin - NME",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkd3ZUtKb2xpZkowSTlGRWo2Y0xESE1FUi1xR05TM2ZwWm8zZXJ4a1h0YThaZUNuT3FXOHpTaEo2dkRibHNEOUJFMm8xSUtiamRkRG5ERGhQNl9yUzVDOHRxeUdsdkVZdjYyb2N2dHRPWlV0bU1jVlA1YmIzV3hXcWJ4azVzb3lLa0l1aXJhSFAxTDZQ?oc=5",
-    "publishedAt": "2026-11-27T15:50:14.000Z",
-    "summary": "Serge Pizzorno's Soundtrack Of My Life: Oasis, Aphex Twin NME",
     "image": null
   },
   {
@@ -636,15 +645,6 @@
     "url": "https://loudwire.com/ixp/295/p/andy-taylor-duran-duran-dead/",
     "publishedAt": "2026-11-25T22:10:35.000Z",
     "summary": "The guitarist had bravely battled cancer for nearly a decade. Continue reading…",
-    "image": null
-  },
-  {
-    "id": "pitchfork-https://pitchfork.com/story/bradford-cox-reveals-autism-diagnosis/",
-    "source": "pitchfork",
-    "title": "Bradford Cox Reveals Autism Diagnosis",
-    "url": "https://pitchfork.com/story/bradford-cox-reveals-autism-diagnosis/",
-    "publishedAt": "2026-11-25T19:17:29.000Z",
-    "summary": "“I didn’t understand that I was unable to stop talking, that I was in this neurodivergent state”",
     "image": null
   },
   {
