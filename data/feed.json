@@ -1,11 +1,83 @@
 [
   {
-    "id": "billboard-https://www.billboard.com/music/latin/eladio-carrion-raises-196000-puerto-rico-uplifting-moments-1236395438/",
+    "id": "loudwire-https://loudwire.com/lorna-shore-will-ramos-prank-actual-new-head-tattoo/",
+    "source": "loudwire",
+    "title": "Lorna Shore Singer Cops to Prank, Reveals Actual New Head Tattoo",
+    "url": "https://loudwire.com/lorna-shore-will-ramos-prank-actual-new-head-tattoo/",
+    "publishedAt": "2026-12-05T23:18:02.000Z",
+    "summary": "The Lorna Shore singer revealed the face tattoo on the back of his skull was a prank, but he did actually get a new skull tattoo. Continue reading…",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/music-news/jennifer-hudson-pope-leo-xiv-vatican-concert-1236396287/",
     "source": "billboard",
-    "title": "Eladio Carrión Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin Music",
-    "url": "https://www.billboard.com/music/latin/eladio-carrion-raises-196000-puerto-rico-uplifting-moments-1236395438/",
-    "publishedAt": "2026-12-05T15:00:00.000Z",
-    "summary": "Plus, Fuerza Regida revisits música mexicana classics and Maluma and Grupo Niche spark a salsa-fueled reunion.",
+    "title": "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
+    "url": "https://www.billboard.com/music/music-news/jennifer-hudson-pope-leo-xiv-vatican-concert-1236396287/",
+    "publishedAt": "2026-12-05T23:08:51.000Z",
+    "summary": "Pope Leo XIV said he was happy to welcome a fellow Chicagoan to the Vatican.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/",
+    "source": "billboard",
+    "title": "Inside Drake’s Epic ‘Fortnite’ Concert: Captain X Reveal, Hit-Filled Setlist & More",
+    "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/",
+    "publishedAt": "2026-12-05T21:34:00.000Z",
+    "summary": "The rap superstar brought “God’s Plan,” “Hotline Bling” and other hits to the game’s Chapter 7 finale.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/pop/taylor-swift-sabrina-carpenter-julia-roberts-interview-1236396260/",
+    "source": "billboard",
+    "title": "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
+    "url": "https://www.billboard.com/music/pop/taylor-swift-sabrina-carpenter-julia-roberts-interview-1236396260/",
+    "publishedAt": "2026-12-05T19:58:42.000Z",
+    "summary": "The pop superstar discussed how she chooses collaborators in an interview with Julia Roberts for THR.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/chart-beat/ariana-grande-petal-number-one-pop-airplay-1236396256/",
+    "source": "billboard",
+    "title": "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
+    "url": "https://www.billboard.com/music/chart-beat/ariana-grande-petal-number-one-pop-airplay-1236396256/",
+    "publishedAt": "2026-12-05T19:48:49.000Z",
+    "summary": "The pop superstar earns her 12th No. 1 at the format.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/music-news/judge-allows-kennedy-center-two-year-renovation-1236396242/",
+    "source": "billboard",
+    "title": "Judge Allows Kennedy Center to Begin Two-Year Renovation",
+    "url": "https://www.billboard.com/music/music-news/judge-allows-kennedy-center-two-year-renovation-1236396242/",
+    "publishedAt": "2026-12-05T17:58:49.000Z",
+    "summary": "The ruling allows President Trump to shutter the arts institution, but blocks its immediate demolition.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/culture/product-recommendations/how-to-watch-lil-jon-perform-texas-vs-georgia-football-free-1236395474/",
+    "source": "billboard",
+    "title": "How to Watch Lil Jon Perform at the Texas vs. Georgia College Football Game Online for Free",
+    "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-lil-jon-perform-texas-vs-georgia-football-free-1236395474/",
+    "publishedAt": "2026-12-05T17:00:00.000Z",
+    "summary": "The SEC Championship kicks off Saturday at 1 p.m. PT/4 p.m. ET, with several streaming services offering free trials to watch Lil Jon’s performance online.",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/federal-judge-allows-kennedy-center-two-year-renovation-1235670467/",
+    "source": "rolling-stone",
+    "title": "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
+    "url": "https://www.rollingstone.com/music/music-news/federal-judge-allows-kennedy-center-two-year-renovation-1235670467/",
+    "publishedAt": "2026-12-05T16:34:33.000Z",
+    "summary": "However, Trump hints that work won't begin on $257 million renovation until he is \"given recognition\" at performing arts center",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-features/jack-johnson-interview-surfilmusic-documentary-punk-band-1235530504/",
+    "source": "rolling-stone",
+    "title": "Jack Johnson Looks Back: From Punk Rock and Surf Films to ‘Mellow’ Stardom",
+    "url": "https://www.rollingstone.com/music/music-features/jack-johnson-interview-surfilmusic-documentary-punk-band-1235530504/",
+    "publishedAt": "2026-12-05T16:00:00.000Z",
+    "summary": "With his documentary SURFILMUSIC now online, Johnson tells the story of his improbable life journey",
     "image": null
   },
   {
@@ -27,6 +99,15 @@
     "image": null
   },
   {
+    "id": "billboard-https://www.billboard.com/music/latin/eladio-carrion-raises-196000-puerto-rico-uplifting-moments-1236395438/",
+    "source": "billboard",
+    "title": "Eladio Carrión Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin Music",
+    "url": "https://www.billboard.com/music/latin/eladio-carrion-raises-196000-puerto-rico-uplifting-moments-1236395438/",
+    "publishedAt": "2026-12-05T15:00:00.000Z",
+    "summary": "Plus, Fuerza Regida revisits música mexicana classics and Maluma and Grupo Niche spark a salsa-fueled reunion.",
+    "image": null
+  },
+  {
     "id": "rolling-stone-https://www.rollingstone.com/music/music-features/robert-earl-keen-merry-christmas-from-the-family-1235670116/",
     "source": "rolling-stone",
     "title": "Robert Earl Keen’s Christmas Tour Has Become Its Own Twisted Tradition",
@@ -42,6 +123,24 @@
     "url": "https://www.rollingstone.com/music/music-features/roger-waters-david-gilmour-feud-pink-floyd-1235670225/",
     "publishedAt": "2026-12-05T14:05:00.000Z",
     "summary": "Bands like CCR, Guns N' Roses, Oasis, and Fleetwood Mac have had their rough moments, but the rock world has never seen anything quite like the Pink Floyd beef",
+    "image": null
+  },
+  {
+    "id": "kerrang-https://news.google.com/rss/articles/CBMifkFVX3lxTFA0TUlzM184WUpFeE9QakZwY3VtODYtOUUzdE03OV9qZlgtYnpkVHRtMTAtVGlxWUdVTjBieWVnaDZfZ3loU1hTNE1feTl0X0RFNWp0QllqRzlEVGcxZHVRZWxYaGZvTnJseHhldHppZXlBZHpqNjVMSkVhZlM1Zw?oc=5",
+    "source": "kerrang",
+    "title": "Wargasm- Right To Remain Violent - Exclusive Kerrang! Variant Signed By The Band - Kerrang!",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0TUlzM184WUpFeE9QakZwY3VtODYtOUUzdE03OV9qZlgtYnpkVHRtMTAtVGlxWUdVTjBieWVnaDZfZ3loU1hTNE1feTl0X0RFNWp0QllqRzlEVGcxZHVRZWxYaGZvTnJseHhldHppZXlBZHpqNjVMSkVhZlM1Zw?oc=5",
+    "publishedAt": "2026-12-05T13:47:39.000Z",
+    "summary": "Wargasm- Right To Remain Violent - Exclusive Kerrang! Variant Signed By The Band Kerrang!",
+    "image": null
+  },
+  {
+    "id": "nme-https://news.google.com/rss/articles/CBMipwFBVV95cUxQWEcxdC05ZjdvTUVyN2lZeHFXMmY2YlJKRHFhTG1lR2hWZ016TDVrd2tkM2g1aWxqRzRFOEU3LWI1X3BrNnNVd3Fzbk90cjBLYnBjLTUyd3pZd0xRUkQxMWg5VXdmUlNjYmRVV1Fyd2thUi1EbG9sT1dMTlY0VDBYREVNbkRfeHBNY09JNTJySUJ2UTgxSWY0M0h3NWxIMjJrUUVKS1BfVQ?oc=5",
+    "source": "nme",
+    "title": "Ronnie Wood says The Rolling Stones' live hiatus is \"frustrating\" - NME",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWEcxdC05ZjdvTUVyN2lZeHFXMmY2YlJKRHFhTG1lR2hWZ016TDVrd2tkM2g1aWxqRzRFOEU3LWI1X3BrNnNVd3Fzbk90cjBLYnBjLTUyd3pZd0xRUkQxMWg5VXdmUlNjYmRVV1Fyd2thUi1EbG9sT1dMTlY0VDBYREVNbkRfeHBNY09JNTJySUJ2UTgxSWY0M0h3NWxIMjJrUUVKS1BfVQ?oc=5",
+    "publishedAt": "2026-12-05T12:56:16.000Z",
+    "summary": "Ronnie Wood says The Rolling Stones' live hiatus is \"frustrating\" NME",
     "image": null
   },
   {
@@ -126,66 +225,12 @@
     "image": null
   },
   {
-    "id": "billboard-https://www.billboard.com/pro/billboard-canada-women-in-music-40-under-40-event-recaps/",
-    "source": "billboard",
-    "title": "In Canada: Billboard Canada Women in Music & 40 Under 40 Celebrations Draw Major Industry Players",
-    "url": "https://www.billboard.com/pro/billboard-canada-women-in-music-40-under-40-event-recaps/",
-    "publishedAt": "2026-12-05T01:08:58.000Z",
-    "summary": "Also this week: A Finneas cover leads to a big streaming surge for Feist's \"My Moon My Man.\"",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/rb-hip-hop/suge-knight-tupac-tapes-angie-martinez-diddy-biggie-1236396124/",
-    "source": "billboard",
-    "title": "Suge Knight Says ‘Hip-Hop Would’ve Been Better as a Whole’ If ‘Tupac Tapes’ Aired in 1996: ‘It Would’ve Forced Us to Sit Down as Men’",
-    "url": "https://www.billboard.com/music/rb-hip-hop/suge-knight-tupac-tapes-angie-martinez-diddy-biggie-1236396124/",
-    "publishedAt": "2026-12-05T01:06:25.000Z",
-    "summary": "The former Death Row boss claims he would've been open to meeting with Diddy and Biggie.",
-    "image": null
-  },
-  {
     "id": "loudwire-https://loudwire.com/william-shatner-tour-dates-2027/",
     "source": "loudwire",
     "title": "William Shatner's Metal Band Announces 2027 U.S. Tour Dates",
     "url": "https://loudwire.com/william-shatner-tour-dates-2027/",
     "publishedAt": "2026-12-05T00:39:51.000Z",
     "summary": "Yes, it's the same William Shatner of Star Trek fame who also happens to now have his own metal band. Continue reading…",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/pro/billie-holiday-anuel-aa-pardoned-president-donald-trump/",
-    "source": "billboard",
-    "title": "Billie Holiday and Anuel AA Pardoned by President Trump",
-    "url": "https://www.billboard.com/pro/billie-holiday-anuel-aa-pardoned-president-donald-trump/",
-    "publishedAt": "2026-12-05T00:20:40.000Z",
-    "summary": "The two artists were included on a list of more than 60 clemency grants issued by the president this week.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/pop/carly-rae-jepsen-grand-theft-auto-vi-run-away-with-me-1236396075/",
-    "source": "billboard",
-    "title": "Watch Carly Rae Jepsen Play the ‘Grand Theft Auto VI’ Mission That Has ‘Run Away With Me’ Blowing Up: ‘A New Life for a Song I Love So Dearly’",
-    "url": "https://www.billboard.com/music/pop/carly-rae-jepsen-grand-theft-auto-vi-run-away-with-me-1236396075/",
-    "publishedAt": "2026-12-05T00:19:01.000Z",
-    "summary": "Could the 2015 cult-classic debut on next week's Billboard Hot 100?",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/",
-    "source": "billboard",
-    "title": "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
-    "url": "https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/",
-    "publishedAt": "2026-12-04T23:57:15.000Z",
-    "summary": "The world's largest DIY music distributor is asking to dismiss the case as legally baseless.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/pro/youtube-demonetizes-ai-music-track-ai-deepfakes/",
-    "source": "billboard",
-    "title": "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
-    "url": "https://www.billboard.com/pro/youtube-demonetizes-ai-music-track-ai-deepfakes/",
-    "publishedAt": "2026-12-04T23:47:09.000Z",
-    "summary": "In a new interview, YouTube's Waleed Diab explains the company's new push to regulate harmful uses of AI on its platform.",
     "image": null
   },
   {
@@ -216,15 +261,6 @@
     "image": null
   },
   {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/johnny-cash-estate-settles-coca-cola-lawsuit-soundalike-ad-1235670299/",
-    "source": "rolling-stone",
-    "title": "Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad",
-    "url": "https://www.rollingstone.com/music/music-news/johnny-cash-estate-settles-coca-cola-lawsuit-soundalike-ad-1235670299/",
-    "publishedAt": "2026-12-04T21:08:57.000Z",
-    "summary": "Country legend's estate and soda makers reach agreement over a year after lawsuit brought forth by the ELVIS Act",
-    "image": null
-  },
-  {
     "id": "pitchfork-https://pitchfork.com/story/watch-carly-rae-jepsen-attempt-to-play-gta-vi/",
     "source": "pitchfork",
     "title": "Watch Carly Rae Jepsen Attempt to Play GTA VI",
@@ -249,15 +285,6 @@
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSkhxTk83d01wZ2NycWg4ZnpfV1ltelFKRjFMQkhfTEctZkFROEtNSDZNNWNVckNicjVNdnU0RUgxazhOUHh0d3QyYzluLTQzdE1zUzhHT0lOQU95VTljNlR0dm9zU2tSU0VrblJEWUJuaFN1THJIZE4xYUlKeWgtU0JmX0Fpa2kxd3cxa19OU3dDbG1oRE1ha1dXRWNiNUNUTkE?oc=5",
     "publishedAt": "2026-12-04T19:05:05.000Z",
     "summary": "Noel Gallagher’s handwritten Oasis lyric sheets go up for sale NME",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-features/slayyyter-lana-del-rey-karol-g-songs-you-need-to-know-1235669498/",
-    "source": "rolling-stone",
-    "title": "Lana Del Rey, Slayyyter, and All the Songs You Need to Know This Week",
-    "url": "https://www.rollingstone.com/music/music-features/slayyyter-lana-del-rey-karol-g-songs-you-need-to-know-1235669498/",
-    "publishedAt": "2026-12-04T18:54:38.000Z",
-    "summary": "Looking for the week’s best new music? Check out our Songs You Need to Know playlist",
     "image": null
   },
   {
@@ -450,15 +477,6 @@
     "image": null
   },
   {
-    "id": "nme-https://news.google.com/rss/articles/CBMiugFBVV95cUxQLXFtekJaamxBa1I4Vy1EZjNhb3hNaEFHVVN3bzJuWjVuVTJjNDg5bFEycEVPWlRaV2EyblhIemctZFNSYzlTalltMURlMEtlRGtqNHRuaE4xTVBPa3NsWmpiSVp4TXVYeDgwa3lmUlhBNm9kUXNtaGNldzY3c0RtTlFlV0lxc2NfbVZvMG5rWll4aEJxM0UtWXFqVVpobUJJYVRscU5ibE4ycFNsYzBabjhaX1NENmtnUGc?oc=5",
-    "source": "nme",
-    "title": "The Distillers announce first album in 24 years 'Prey' and release explosive new single 'Black Daffodils’ - NME",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLXFtekJaamxBa1I4Vy1EZjNhb3hNaEFHVVN3bzJuWjVuVTJjNDg5bFEycEVPWlRaV2EyblhIemctZFNSYzlTalltMURlMEtlRGtqNHRuaE4xTVBPa3NsWmpiSVp4TXVYeDgwa3lmUlhBNm9kUXNtaGNldzY3c0RtTlFlV0lxc2NfbVZvMG5rWll4aEJxM0UtWXFqVVpobUJJYVRscU5ibE4ycFNsYzBabjhaX1NENmtnUGc?oc=5",
-    "publishedAt": "2026-12-04T10:38:05.000Z",
-    "summary": "The Distillers announce first album in 24 years 'Prey' and release explosive new single 'Black Daffodils’ NME",
-    "image": null
-  },
-  {
     "id": "uncut-https://www.uncut.co.uk/news/nick-cave-adrianne-lenker-and-anohni-to-headline-end-of-the-road-2027-157402/",
     "source": "uncut",
     "title": "Nick Cave, Adrianne Lenker and Anohni to headline End Of The Road 2027",
@@ -528,15 +546,6 @@
     "url": "https://loudwire.com/lorna-shore-will-ramos-face-tattoo/",
     "publishedAt": "2026-12-03T20:21:50.000Z",
     "summary": "Lorna Shore's Will Ramos got a new face tattoo, but it's not exactly what (or where) you might expect. Continue reading…",
-    "image": null
-  },
-  {
-    "id": "loudwire-https://loudwire.com/kip-winger-metallica-throwing-darts-reaction/",
-    "source": "loudwire",
-    "title": "Kip Winger's Reaction to Metallica Music Video Dartboard Moment ",
-    "url": "https://loudwire.com/kip-winger-metallica-throwing-darts-reaction/",
-    "publishedAt": "2026-12-03T19:47:25.000Z",
-    "summary": "Some bands have their success determined by fans while others have it come down to Metallica throwing darts at their photo. Continue reading…",
     "image": null
   },
   {
@@ -708,15 +717,6 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMkt4LXZycG5JXy1sYUpKNU9yN1d2OUhnZTJ3X2taLUdDZS1zdFRudmp3a252MWwxZWEzR2YzakIyRWdCRjJvUXM2NHJ4c3VXQ3BKUFpXWDJRdWMtalNrYXhHZ3k2eWU5UEJoaC1iUWpSV0EyZEZBY1Q1RlYzX0NRVmZDbWlOYWNCTXdsNWRGN2xYdnBUd3MzR3ZhcjRydw?oc=5",
     "publishedAt": "2026-11-30T15:48:45.000Z",
     "summary": "“We have lots of motifs based on Japanese food”: How HANABIE. cooked up their tasty new album, UMAMI Kerrang!",
-    "image": null
-  },
-  {
-    "id": "kerrang-https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0EyaEI0VFluMzVPcU5TdHZqMkFtNVl6VmxQbGdtYW81RGRndHpVa2Q2MHQ0UnliZThURWxEQnVPYU13ejUySWJJazJYbkd3ZmZkTlJaVzY0V3RLdXZ2MjBsSXE3Y0FkOVluTE5KNHFwbFY1NXF0UmhsREtTbmZDaUdNUGR3R191?oc=5",
-    "source": "kerrang",
-    "title": "The Smashing Pumpkins announce The Rats In A Cage UK tour featuring two sets each night - Kerrang!",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0EyaEI0VFluMzVPcU5TdHZqMkFtNVl6VmxQbGdtYW81RGRndHpVa2Q2MHQ0UnliZThURWxEQnVPYU13ejUySWJJazJYbkd3ZmZkTlJaVzY0V3RLdXZ2MjBsSXE3Y0FkOVluTE5KNHFwbFY1NXF0UmhsREtTbmZDaUdNUGR3R191?oc=5",
-    "publishedAt": "2026-11-30T11:23:44.000Z",
-    "summary": "The Smashing Pumpkins announce The Rats In A Cage UK tour featuring two sets each night Kerrang!",
     "image": null
   }
 ]
