@@ -1,20 +1,263 @@
 [
   {
-    "id": "billboard-https://www.billboard.com/music/music-news/peter-gabriel-ai-manipulate-behavior-positive-way-1236397175/",
-    "source": "billboard",
-    "title": "Peter Gabriel Is Optimistic About AI, Thinks It Could ‘Manipulate Our Behavior in a Positive Way’",
-    "url": "https://www.billboard.com/music/music-news/peter-gabriel-ai-manipulate-behavior-positive-way-1236397175/",
-    "publishedAt": "2026-12-07T18:08:27.000Z",
-    "summary": "\"I think we are living in extraordinary times that are going to transform the way we live,\" he said.",
+    "id": "uncut-https://www.uncut.co.uk/news/the-who-headline-teenage-cancer-trust-shows-royal-albert-hall-157434/",
+    "source": "uncut",
+    "title": "The Who to headline two Teenage Cancer Trust shows in March",
+    "url": "https://www.uncut.co.uk/news/the-who-headline-teenage-cancer-trust-shows-royal-albert-hall-157434/",
+    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "summary": "The Royal Albert Hall will also play host to Garbage, The Breeders and Peaches",
     "image": null
   },
   {
-    "id": "billboard-https://www.billboard.com/lists/mariah-carey-hot-100-christmas-number-one-23-weeks/",
+    "id": "billboard-https://www.billboard.com/music/concerts/finn-wolfhard-australian-tour-2027-dates-1236398488/",
     "source": "billboard",
-    "title": "Mariah Carey’s ‘All I Want for Christmas Is You’ Back at No. 1 on Hot 100 for 23rd Week",
-    "url": "https://www.billboard.com/lists/mariah-carey-hot-100-christmas-number-one-23-weeks/",
-    "publishedAt": "2026-12-07T18:07:56.000Z",
-    "summary": "The classic halts the reign of Ella Langley’s “Choosin’ Texas.”",
+    "title": "Finn Wolfhard Announces Debut Australian Tour for 2027",
+    "url": "https://www.billboard.com/music/concerts/finn-wolfhard-australian-tour-2027-dates-1236398488/",
+    "publishedAt": "2026-12-08T08:02:49.000Z",
+    "summary": "The Stranger Things star will bring his sophomore solo album, Fire From the Hip, to three Australian cities in February.",
+    "image": null
+  },
+  {
+    "id": "uncut-https://www.uncut.co.uk/features/bruce-springsteen-when-born-in-the-u-s-a-became-a-political-battleground-157451/",
+    "source": "uncut",
+    "title": "Bruce Springsteen: when “Born In The U.S.A.” became a political battleground",
+    "url": "https://www.uncut.co.uk/features/bruce-springsteen-when-born-in-the-u-s-a-became-a-political-battleground-157451/",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
+    "summary": "How Ronald Reagan helped cement one of music's most persistent misconceptions about what this song really meant",
+    "image": null
+  },
+  {
+    "id": "uncut-https://www.uncut.co.uk/features/troubadours-electric-visionaries-and-psychedelic-wanderers-21-folk-albums-for-curious-beginners-157435/",
+    "source": "uncut",
+    "title": "Troubadours, electric visionaries and psychedelic wanderers: 21 folk albums for curious beginners",
+    "url": "https://www.uncut.co.uk/features/troubadours-electric-visionaries-and-psychedelic-wanderers-21-folk-albums-for-curious-beginners-157435/",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
+    "summary": "From Joan Baez and Bob Dylan to Lankum and Bon Iver, we trace folk music's journey from ancient ballads to modern reinventions",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
+    "source": "rolling-stone",
+    "title": "Mike Love’s Cause of Death Revealed",
+    "url": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
+    "publishedAt": "2026-12-08T04:04:00.000Z",
+    "summary": "The Beach Boys’ longtime lead singer, who played his last concert in October, was 85",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/music-news/mariah-carey-super-bowl-2027-national-anthem-lainey-wilson-john-legend-1236398467/",
+    "source": "billboard",
+    "title": "Mariah Carey Set to Sing National Anthem at 2027 Super Bowl",
+    "url": "https://www.billboard.com/music/music-news/mariah-carey-super-bowl-2027-national-anthem-lainey-wilson-john-legend-1236398467/",
+    "publishedAt": "2026-12-08T04:02:19.000Z",
+    "summary": "The performance will mark Carey’s return to the Super Bowl national anthem stage 25 years after she first sang it in 2002.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/photos/zhang-hanrui-billboard-china-global-no-1s-1236397685/",
+    "source": "billboard",
+    "title": "Zhang Hanrui, Finding His Own Horizon: Billboard China Global No. 1s",
+    "url": "https://www.billboard.com/photos/zhang-hanrui-billboard-china-global-no-1s-1236397685/",
+    "publishedAt": "2026-12-08T04:00:39.000Z",
+    "summary": "Released on Oct. 18, Zhang’s birthday, “Baby's Horizon” wasted little time making its mark.",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/mariah-carey-john-legend-lainey-wilson-super-bowl-pregame-show-1235671491/",
+    "source": "rolling-stone",
+    "title": "Mariah Carey, John Legend, and Lainey Wilson to Perform at Super Bowl LXI Pregame Show",
+    "url": "https://www.rollingstone.com/music/music-news/mariah-carey-john-legend-lainey-wilson-super-bowl-pregame-show-1235671491/",
+    "publishedAt": "2026-12-08T03:00:29.000Z",
+    "summary": "The three artists will take the stage at SoFi Stadium in Los Angeles ahead of Jay-Z's headlining halftime gig",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/music-news/alphatheta-social-connection-study-best-friend-partner-1236398324/",
+    "source": "billboard",
+    "title": "New Study Finds That More Than Half of Music Fans Have Met a Partner or Best Friend on the Dance Floor",
+    "url": "https://www.billboard.com/music/music-news/alphatheta-social-connection-study-best-friend-partner-1236398324/",
+    "publishedAt": "2026-12-08T02:48:56.000Z",
+    "summary": "A study commissioned by AlphaTheta, the company behind Pioneer DJ, found that 52% of people aged 18-45 in the UK & Europe have met their partner or best friend through their local music scene.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/chart-beat/pink-floyd-dark-side-of-the-moon-1000-weeks-billboard-200-1236398155/",
+    "source": "billboard",
+    "title": "Pink Floyd’s ‘The Dark Side of the Moon’ Hits Historic 1,000 Weeks on Billboard 200 Chart",
+    "url": "https://www.billboard.com/music/chart-beat/pink-floyd-dark-side-of-the-moon-1000-weeks-billboard-200-1236398155/",
+    "publishedAt": "2026-12-08T02:02:00.000Z",
+    "summary": "The 1973 classic is the first album to spend 1,000 weeks on the chart.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/pro/sauce-walka-sex-trafficking-case-revealed-fbi-document/",
+    "source": "billboard",
+    "title": "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million",
+    "url": "https://www.billboard.com/pro/sauce-walka-sex-trafficking-case-revealed-fbi-document/",
+    "publishedAt": "2026-12-08T01:39:09.000Z",
+    "summary": "A newly unsealed warrant details the Houston rapper's federal charges.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/latin/bruno-mars-shows-his-passion-for-wrestling-in-mexico-1236398235/",
+    "source": "billboard",
+    "title": "Bruno Mars Shows His Passion for Wrestling in Mexico: ‘In Another Life, I Was a Luchador’",
+    "url": "https://www.billboard.com/music/latin/bruno-mars-shows-his-passion-for-wrestling-in-mexico-1236398235/",
+    "publishedAt": "2026-12-08T00:04:28.000Z",
+    "summary": "In addition to Mars, Camila Cabello also enjoyed some Mexican professional wrestling over the weekend.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/rb-hip-hop/cardi-b-tiny-desk-concert-streaming-release-1236398085/",
+    "source": "billboard",
+    "title": "Cardi B’s Electric Tiny Desk Concert Is Coming to Streaming Services: ‘Y’all Waited Long Enough’",
+    "url": "https://www.billboard.com/music/rb-hip-hop/cardi-b-tiny-desk-concert-streaming-release-1236398085/",
+    "publishedAt": "2026-12-07T23:13:37.000Z",
+    "summary": "Cardi's Tiny Desk was a long time coming.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/video/billboard-hot-100-top-10-countdown-for-december-12th-2026/",
+    "source": "billboard",
+    "title": "Billboard Hot 100 Top 10 Countdown for December 12, 2026 | Billboard News",
+    "url": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-for-december-12th-2026/",
+    "publishedAt": "2026-12-07T23:12:32.000Z",
+    "summary": "Mariah Carey is back on top of the Hot 100 with her Christmas classic, as several other holiday favorites from Wham!, Brenda Lee, Ariana Grande and Kelly Clarkson round out the top 10. Tetris Kelly: There’s a new No.1 in town and I bet you can guess which one Santa sent to the top. This […]",
+    "image": null
+  },
+  {
+    "id": "pitchfork-https://pitchfork.com/story/fka-twigs-is-the-best-part-of-don-tolivers-vogue-video/",
+    "source": "pitchfork",
+    "title": "FKA twigs Is the Best Part of Don Toliver’s “Vogue” Video",
+    "url": "https://pitchfork.com/story/fka-twigs-is-the-best-part-of-don-tolivers-vogue-video/",
+    "publishedAt": "2026-12-07T23:03:26.000Z",
+    "summary": "She vogues in it, of course",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/music-news/ryan-murphy-rachel-berry-sing-olivia-rodrigo-glee-reboot-1236398053/",
+    "source": "billboard",
+    "title": "Ryan Murphy & Lea Michele Already ‘Talking About’ Rachel Berry Singing Olivia Rodrigo’s Songs on ‘Glee’ Reboot",
+    "url": "https://www.billboard.com/music/music-news/ryan-murphy-rachel-berry-sing-olivia-rodrigo-glee-reboot-1236398053/",
+    "publishedAt": "2026-12-07T23:00:54.000Z",
+    "summary": "The screenwriter also revealed that the revamped show will start shooting this spring.",
+    "image": null
+  },
+  {
+    "id": "pitchfork-https://pitchfork.com/story/nts-launches-london-festival-with-atlas-sound-still-house-plants-more/",
+    "source": "pitchfork",
+    "title": "NTS Launches London Festival With Atlas Sound, Still House Plants, More",
+    "url": "https://pitchfork.com/story/nts-launches-london-festival-with-atlas-sound-still-house-plants-more/",
+    "publishedAt": "2026-12-07T22:42:37.000Z",
+    "summary": "Also catch Heavensouls, Helen, Klein, Merzbow, and Vashti Bunyan at venues across the city in April",
+    "image": null
+  },
+  {
+    "id": "louder-than-war-https://louderthanwar.com/the-musos-awards-punk-electric-ballroom-london-live-review-of-classic-bands-and-7-new-punk-bands-to-watch/",
+    "source": "louder-than-war",
+    "title": "The Musos Awards – PUNK: Electric Ballroom, London – Live Review of classic bands and 7 new punk bands to watch",
+    "url": "https://louderthanwar.com/the-musos-awards-punk-electric-ballroom-london-live-review-of-classic-bands-and-7-new-punk-bands-to-watch/",
+    "publishedAt": "2026-12-07T22:32:39.000Z",
+    "summary": "Musos awards brings punk old and new The post The Musos Awards – PUNK: Electric Ballroom, London – Live Review of classic bands and 7 new punk bands to watch appeared first on Louder Than War.",
+    "image": null
+  },
+  {
+    "id": "louder-than-war-https://louderthanwar.com/yaang-friends-a-spezial-krautrock-set-live-review/",
+    "source": "louder-than-war",
+    "title": "YAANG & Friends: A Spezial Krautrock Set – Live Review",
+    "url": "https://louderthanwar.com/yaang-friends-a-spezial-krautrock-set-live-review/",
+    "publishedAt": "2026-12-07T21:42:50.000Z",
+    "summary": "Yaang in Motorik extravaganza The post YAANG & Friends: A Spezial Krautrock Set – Live Review appeared first on Louder Than War.",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/billy-joel-band-without-billy-joel-1235671207/",
+    "source": "rolling-stone",
+    "title": "See the Billy Joel Band Play Their First Concert Without Billy Joel",
+    "url": "https://www.rollingstone.com/music/music-news/billy-joel-band-without-billy-joel-1235671207/",
+    "publishedAt": "2026-12-07T21:20:36.000Z",
+    "summary": "It’s been nearly two years since they backed the Piano Man himself, but Joel’s longtime band is staying busy by booking gigs with longtime tribute band singer Mike DelGuidice on lead vocals",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/michael-jackson-thriller-sells-auction-record-price-1235671204/",
+    "source": "rolling-stone",
+    "title": "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
+    "url": "https://www.rollingstone.com/music/music-news/michael-jackson-thriller-sells-auction-record-price-1235671204/",
+    "publishedAt": "2026-12-07T21:05:04.000Z",
+    "summary": "Designed by Deborah Nadoolman Landis, the jacket is one of two the pop icon wore in the celebrated music video for his hit single",
+    "image": null
+  },
+  {
+    "id": "loudwire-https://loudwire.com/most-anticipated-feb-2027-album-ayron-jones-excuse-me-vs-slashs-flying-blind/",
+    "source": "loudwire",
+    "title": "VOTE: More Anticipated Feb. 2027 Album - Ayron Jones vs. Slash",
+    "url": "https://loudwire.com/most-anticipated-feb-2027-album-ayron-jones-excuse-me-vs-slashs-flying-blind/",
+    "publishedAt": "2026-12-07T20:56:53.000Z",
+    "summary": "Two modern rock greats in Ayron Jones and Slash will be releasing new albums in February. Which are you anticipating more? Continue reading…",
+    "image": null
+  },
+  {
+    "id": "pitchfork-https://pitchfork.com/story/dj-haram-cleo-reed-kelly-moran-and-more-sign-open-letter-in-wake-of-pioneer-works-palantir-party/",
+    "source": "pitchfork",
+    "title": "DJ Haram, Cleo Reed, More Sign Letter Denouncing Pioneer Works for Hosting Palantir Party",
+    "url": "https://pitchfork.com/story/dj-haram-cleo-reed-kelly-moran-and-more-sign-open-letter-in-wake-of-pioneer-works-palantir-party/",
+    "publishedAt": "2026-12-07T19:56:20.000Z",
+    "summary": "The Brooklyn nonprofit has faced multiple boycotts after renting its space to the notorious surveillance company",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-country/jeanne-pruett-country-singer-dead-obit-1235670992/",
+    "source": "rolling-stone",
+    "title": "Jeanne Pruett, Pioneering Country Singer Behind ‘Satin Sheets,’ Dead at 91",
+    "url": "https://www.rollingstone.com/music/music-country/jeanne-pruett-country-singer-dead-obit-1235670992/",
+    "publishedAt": "2026-12-07T19:52:52.000Z",
+    "summary": "The Grand Ole Opry member, who was a vocal advocate for songwriters, died from complications of dementia at home in Tennessee",
+    "image": null
+  },
+  {
+    "id": "pitchfork-https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/",
+    "source": "pitchfork",
+    "title": "Underscores Reboots Canceled Shows for 2027",
+    "url": "https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/",
+    "publishedAt": "2026-12-07T19:29:16.000Z",
+    "summary": "She’d postponed a chunk of her North American tour to open for Charli xcx",
+    "image": null
+  },
+  {
+    "id": "loudwire-https://loudwire.com/william-shatner-greatest-rock-album/",
+    "source": "loudwire",
+    "title": "'Unlike Anything Else' - William Shatner Names Best Rock Album",
+    "url": "https://loudwire.com/william-shatner-greatest-rock-album/",
+    "publishedAt": "2026-12-07T18:56:36.000Z",
+    "summary": "William Shatner named The Who's 'Who's Next' as the greatest rock album ever and complimented Pete Townshend's guitar playing. Continue reading…",
+    "image": null
+  },
+  {
+    "id": "nme-https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUtnUkk2WjlPdW1SUEpvdWFpVWllU2FHWGpNekoyZDdnQTFtUjVsdzJidmxKYjJYRXVHaURVUnlUSnF6dEFLaGJhblNNQjJ4UERBdFB4MHA0NUw1Wm5RNHYxMnVrS1dfeGV1WlgxLURPbEpkSzFjR0l2R0daNGdpLTA4aGItZC1mNGlkY2ZKWUpFdjl0bVhZ?oc=5",
+    "source": "nme",
+    "title": "OzzFest 2027: Line-up announced for UK edition - NME",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUtnUkk2WjlPdW1SUEpvdWFpVWllU2FHWGpNekoyZDdnQTFtUjVsdzJidmxKYjJYRXVHaURVUnlUSnF6dEFLaGJhblNNQjJ4UERBdFB4MHA0NUw1Wm5RNHYxMnVrS1dfeGV1WlgxLURPbEpkSzFjR0l2R0daNGdpLTA4aGItZC1mNGlkY2ZKWUpFdjl0bVhZ?oc=5",
+    "publishedAt": "2026-12-07T18:52:34.000Z",
+    "summary": "OzzFest 2027: Line-up announced for UK edition NME",
+    "image": null
+  },
+  {
+    "id": "pitchfork-https://pitchfork.com/story/burial-dub-cameron-winter-pz-and-more-this-weeks-pitchfork-selects-playlist/",
+    "source": "pitchfork",
+    "title": "Burial, Dub Cameron Winter, Pz’, and More: This Week’s Pitchfork Selects Playlist",
+    "url": "https://pitchfork.com/story/burial-dub-cameron-winter-pz-and-more-this-weeks-pitchfork-selects-playlist/",
+    "publishedAt": "2026-12-07T18:10:30.000Z",
+    "summary": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
+    "image": null
+  },
+  {
+    "id": "pitchfork-https://pitchfork.com/story/jack-white-adds-2027-tour-dates/",
+    "source": "pitchfork",
+    "title": "Jack White Adds 2027 Tour Dates",
+    "url": "https://pitchfork.com/story/jack-white-adds-2027-tour-dates/",
+    "publishedAt": "2026-12-07T18:07:42.000Z",
+    "summary": "The North American run behind Frozen Charlotte continues",
     "image": null
   },
   {
@@ -23,7 +266,7 @@
     "title": "Ruby Rose Alleged Sexual Assault Investigation Against Katy Perry Closed: Police",
     "url": "https://www.rollingstone.com/music/music-news/ruby-rose-sexual-assault-katy-perry-investigation-closed-1235671001/",
     "publishedAt": "2026-12-07T18:07:01.000Z",
-    "summary": "Actor denies it’s closed, saying, \"I spoke to Vic police. They say nothing has changed. It’s not closed or filed away as completed\"",
+    "summary": "Actor denies it’s closed, saying, “I spoke to Vic police. They say nothing has changed. It’s not closed or filed away as completed”",
     "image": null
   },
   {
@@ -36,54 +279,18 @@
     "image": null
   },
   {
-    "id": "billboard-https://www.billboard.com/music/features/2026-dance-pop-girls-expand-top-40-taylor-swift-slayyyter-1236396005/",
-    "source": "billboard",
-    "title": "How 2026 Dance-Pop Girls Expanded Top 40’s Swiftian Era",
-    "url": "https://www.billboard.com/music/features/2026-dance-pop-girls-expand-top-40-taylor-swift-slayyyter-1236396005/",
-    "publishedAt": "2026-12-07T17:56:25.000Z",
-    "summary": "From Slayyyter and Tinashe to ADÉLA and Zara Larsson, this year’s biggest pop breakthroughs leaned on dance music for their star-making moments.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/pro/mariah-carey-wins-600k-ruling-all-want-for-christmans-suit/",
-    "source": "billboard",
-    "title": "Mariah Carey Wins $600K Legal Bill From Accuser Who Sued Her Over ‘All I Want for Christmas’",
-    "url": "https://www.billboard.com/pro/mariah-carey-wins-600k-ruling-all-want-for-christmans-suit/",
-    "publishedAt": "2026-12-07T17:52:48.000Z",
-    "summary": "If you come at the Queen of Christmas, you best not miss.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/rock/carrie-underwood-killers-cover-brightside-sunday-football-1236397167/",
-    "source": "billboard",
-    "title": "Carrie Underwood’s Killers Cover Gets Help From Enthusiastic Fans During Sunday Night Football Promo Shoot: Watch",
-    "url": "https://www.billboard.com/music/rock/carrie-underwood-killers-cover-brightside-sunday-football-1236397167/",
-    "publishedAt": "2026-12-07T17:38:30.000Z",
-    "summary": "The small group of Care Bears rocked out a cappella in behind-the-scenes footage shared by the country star.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/awards/jack-whitehall-brit-awards-2027-host-1236397180/",
-    "source": "billboard",
-    "title": "Jack Whitehall to Host 2027 BRIT Awards, Extending His Record as the Longest Serving Host",
-    "url": "https://www.billboard.com/music/awards/jack-whitehall-brit-awards-2027-host-1236397180/",
-    "publishedAt": "2026-12-07T17:31:38.000Z",
-    "summary": "The British comedian is back for a seventh time in the role.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/rb-hip-hop/usher-gives-yung-miami-goyard-bag-spend-dat-show-1236397082/",
-    "source": "billboard",
-    "title": "Usher Gifts Yung Miami a Luxury Bag & Makes It Rain ‘Usher Bucks’ During ‘Spend Dat’ at Miami Show",
-    "url": "https://www.billboard.com/music/rb-hip-hop/usher-gives-yung-miami-goyard-bag-spend-dat-show-1236397082/",
-    "publishedAt": "2026-12-07T17:27:00.000Z",
-    "summary": "The Florida rapper was one of the many guest appearances at the R&B Tour's pair of Hard Rock Stadium shows.",
+    "id": "nme-https://news.google.com/rss/articles/CBMitAFBVV95cUxNeXlPNUtDY2R3RE10Qy1aUGRJeU55dGl6N255ZWJrX1BHU1pvN283S1lXc3VuR1RmYVBYcHcxT25qSGU0N0hzR3R1M21OajJJWmc3Wm1XMVA3SW5IXzlTMlNWMTlnTUdXbllDbGFtbDFrSDlnWEczbFA2MjRWNTF3QjNKdkRLbHJ1NmZPMVJ0ZURMMU5nYW9oWFVkTk90SWhON1pGaTh2VHJteE1mSkdyd0QwUWo?oc=5",
+    "source": "nme",
+    "title": "Celine Dion announces new show to become first ever artist to headline three nights at BST Hyde Park - NME",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeXlPNUtDY2R3RE10Qy1aUGRJeU55dGl6N255ZWJrX1BHU1pvN283S1lXc3VuR1RmYVBYcHcxT25qSGU0N0hzR3R1M21OajJJWmc3Wm1XMVA3SW5IXzlTMlNWMTlnTUdXbllDbGFtbDFrSDlnWEczbFA2MjRWNTF3QjNKdkRLbHJ1NmZPMVJ0ZURMMU5nYW9oWFVkTk90SWhON1pGaTh2VHJteE1mSkdyd0QwUWo?oc=5",
+    "publishedAt": "2026-12-07T17:20:25.000Z",
+    "summary": "Celine Dion announces new show to become first ever artist to headline three nights at BST Hyde Park NME",
     "image": null
   },
   {
     "id": "loudwire-https://loudwire.com/nuno-bettencourt-favorite-guitarist-2026/",
     "source": "loudwire",
-    "title": "Nuno Bettencourt Names His Top Guitar Player of 2026",
+    "title": "Nuno Bettencourt Names His Favorite Guitar Player of 2026",
     "url": "https://loudwire.com/nuno-bettencourt-favorite-guitarist-2026/",
     "publishedAt": "2026-12-07T17:18:24.000Z",
     "summary": "Nuno Bettencourt named his favorite guitar player of 2026 and also explained what separates the greatest guitarists of all time during a new interview. Continue reading…",
@@ -96,33 +303,6 @@
     "url": "https://loudwire.com/limp-bizkit-tribute-fan-died-2001-australia/",
     "publishedAt": "2026-12-07T17:04:10.000Z",
     "summary": "The impact of a fan death at their 2001 Big Day Out performance has long resonated with Limp Bizkit. Continue reading…",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/lists/best-albums-2026/",
-    "source": "billboard",
-    "title": "The 50 Best Albums of 2026: Staff Picks",
-    "url": "https://www.billboard.com/lists/best-albums-2026/",
-    "publishedAt": "2026-12-07T17:02:59.000Z",
-    "summary": "Our staff's favorite albums from the year that was.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/pro/big-loud-jordan-pettit-and-brianne-deslippe-depart/",
-    "source": "billboard",
-    "title": "Big Loud’s Jordan Pettit and Brianne DeSlippe Depart in Restructuring",
-    "url": "https://www.billboard.com/pro/big-loud-jordan-pettit-and-brianne-deslippe-depart/",
-    "publishedAt": "2026-12-07T17:01:02.000Z",
-    "summary": "Stacy Blythe remains as president of the label.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/lists/biggest-music-publishing-stories-2026-ai-acquisitions/",
-    "source": "billboard",
-    "title": "The 6 Biggest Music Publishing Stories of 2026",
-    "url": "https://www.billboard.com/lists/biggest-music-publishing-stories-2026-ai-acquisitions/",
-    "publishedAt": "2026-12-07T17:00:00.000Z",
-    "summary": "From major acquisitions to a brewing fight over royalties, it was anything but a mild year for music publishers.",
     "image": null
   },
   {
@@ -171,21 +351,12 @@
     "image": null
   },
   {
-    "id": "nme-https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUtnUkk2WjlPdW1SUEpvdWFpVWllU2FHWGpNekoyZDdnQTFtUjVsdzJidmxKYjJYRXVHaURVUnlUSnF6dEFLaGJhblNNQjJ4UERBdFB4MHA0NUw1Wm5RNHYxMnVrS1dfeGV1WlgxLURPbEpkSzFjR0l2R0daNGdpLTA4aGItZC1mNGlkY2ZKWUpFdjl0bVhZ?oc=5",
-    "source": "nme",
-    "title": "OzzFest 2027: Line-up announced for UK edition - NME",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUtnUkk2WjlPdW1SUEpvdWFpVWllU2FHWGpNekoyZDdnQTFtUjVsdzJidmxKYjJYRXVHaURVUnlUSnF6dEFLaGJhblNNQjJ4UERBdFB4MHA0NUw1Wm5RNHYxMnVrS1dfeGV1WlgxLURPbEpkSzFjR0l2R0daNGdpLTA4aGItZC1mNGlkY2ZKWUpFdjl0bVhZ?oc=5",
-    "publishedAt": "2026-12-07T15:51:43.000Z",
-    "summary": "OzzFest 2027: Line-up announced for UK edition NME",
-    "image": null
-  },
-  {
     "id": "rolling-stone-https://www.rollingstone.com/music/music-news/taylor-swift-golden-globe-nomination-toy-story-5-song-1235670830/",
     "source": "rolling-stone",
     "title": "Taylor Swift Receives Golden Globe Nomination for ‘Toy Story 5’ Original Song",
     "url": "https://www.rollingstone.com/music/music-news/taylor-swift-golden-globe-nomination-toy-story-5-song-1235670830/",
     "publishedAt": "2026-12-07T15:48:07.000Z",
-    "summary": "\"I Knew It, I Knew You\" will battle it out with original songs from La Bola Negra, Wildwood, The Odyssey, and more",
+    "summary": "“I Knew It, I Knew You” will battle it out with original songs from La Bola Negra, Wildwood, The Odyssey, and more",
     "image": null
   },
   {
@@ -207,6 +378,15 @@
     "image": null
   },
   {
+    "id": "kerrang-https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYmdZQ1prZFJPQ1hRZnJhQXQzQU1jOWJBcHIyLWxtQUs0djBQYk9fVjFuRlJfa0IyY1ZWNmVKeWRCOC1hSS1PWkJmOHE4WVpqZ0EyNE5OSld3enJnNmFfdkJKcS0zUW44bEJydEdJQnIyQ1ZqclVkSExqWlFxeFcyWmVBbF9lelVsbGRtNmdsdmFBanNNb0NiLUVHV0U2WE5tLU9pemZTMENIZjhFSzZoRGUybi0xemFfVGdOOEpOWDRfbVFJUFR2U1A2QWRmSS11TEdMNUwxS0swRFdhS1poUUp3WnUxek1pdW5JQzNBU2xIWWZnZ0Y2cUVB?oc=5",
+    "source": "kerrang",
+    "title": "Ozzfest announces all-star line-up for 2027 UK return, with Limp Bizkit headlining - Kerrang!",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYmdZQ1prZFJPQ1hRZnJhQXQzQU1jOWJBcHIyLWxtQUs0djBQYk9fVjFuRlJfa0IyY1ZWNmVKeWRCOC1hSS1PWkJmOHE4WVpqZ0EyNE5OSld3enJnNmFfdkJKcS0zUW44bEJydEdJQnIyQ1ZqclVkSExqWlFxeFcyWmVBbF9lelVsbGRtNmdsdmFBanNNb0NiLUVHV0U2WE5tLU9pemZTMENIZjhFSzZoRGUybi0xemFfVGdOOEpOWDRfbVFJUFR2U1A2QWRmSS11TEdMNUwxS0swRFdhS1poUUp3WnUxek1pdW5JQzNBU2xIWWZnZ0Y2cUVB?oc=5",
+    "publishedAt": "2026-12-07T15:16:14.000Z",
+    "summary": "Ozzfest announces all-star line-up for 2027 UK return, with Limp Bizkit headlining Kerrang!",
+    "image": null
+  },
+  {
     "id": "loudwire-https://loudwire.com/creed-shinedown-2027-tour-dates/",
     "source": "loudwire",
     "title": "Creed Book 2027 North American Tour With Shinedown + More",
@@ -216,12 +396,30 @@
     "image": null
   },
   {
+    "id": "nme-https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1RrMmJtM1c3R2xSOVBMU1Z2eTV6Z0tCeTRPUXJGYjdZRzdQclRVT0R1a3puLWlHQkVjcXBZSlFXYW03Tm1WUThCRC1sQWItMGdhb2hBRFk0dkJxb0xMSFFBVEhkZ3pfN2ZURERrdmFBSXRFVS02TTFwTktKS0wzMjN5NE1kOHlsLUdRNzQweVU3OEpkajJONWlIcXVRQmdVRTZydzNDeDViRW9LNlhmUk1aOXYwWVRw?oc=5",
+    "source": "nme",
+    "title": "Phoebe Bridgers speaks out on Kalshi trader who made $30k betting on her album sales on same week as KATSEYE's release - NME",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1RrMmJtM1c3R2xSOVBMU1Z2eTV6Z0tCeTRPUXJGYjdZRzdQclRVT0R1a3puLWlHQkVjcXBZSlFXYW03Tm1WUThCRC1sQWItMGdhb2hBRFk0dkJxb0xMSFFBVEhkZ3pfN2ZURERrdmFBSXRFVS02TTFwTktKS0wzMjN5NE1kOHlsLUdRNzQweVU3OEpkajJONWlIcXVRQmdVRTZydzNDeDViRW9LNlhmUk1aOXYwWVRw?oc=5",
+    "publishedAt": "2026-12-07T14:51:06.000Z",
+    "summary": "Phoebe Bridgers speaks out on Kalshi trader who made $30k betting on her album sales on same week as KATSEYE's release NME",
+    "image": null
+  },
+  {
     "id": "loudwire-https://loudwire.com/prong-tommy-victor-self-titled-album-interview/",
     "source": "loudwire",
     "title": "Prong Embrace New York Hardcore Roots With Self-Titled Album",
     "url": "https://loudwire.com/prong-tommy-victor-self-titled-album-interview/",
     "publishedAt": "2026-12-07T14:05:58.000Z",
     "summary": "'It's the hardest record we've made,' proclaims Prong's Tommy Victor to Full Metal Jackie. Continue reading…",
+    "image": null
+  },
+  {
+    "id": "louder-than-war-https://louderthanwar.com/what-do-you-mean-by-obsolete-a-none-more-records-compilation-album-review/",
+    "source": "louder-than-war",
+    "title": "What Do You Mean By Obsolete? A None More Records Compilation – Album Review",
+    "url": "https://louderthanwar.com/what-do-you-mean-by-obsolete-a-none-more-records-compilation-album-review/",
+    "publishedAt": "2026-12-07T13:34:53.000Z",
+    "summary": "What Do You Mean By Obsolete? A None More Records Compilation London-based label of impeccable manners releases a tenth-anniversary celebration of its excellent roster and its continued existence in the land of corporate takeovers. MK Bennett applauds both. You do not know what you think […] The post What Do You Mean By Obsolete? A None More Records Compilation – Album Review appeared first on Louder Than War.",
     "image": null
   },
   {
@@ -243,6 +441,15 @@
     "image": null
   },
   {
+    "id": "louder-than-war-https://louderthanwar.com/yuppie-supper-inchindown-the-ghost-wolves-of-galveston-island-single-review/",
+    "source": "louder-than-war",
+    "title": "Yuppie Supper: Inchindown / The Ghost Wolves of Galveston Island – Single Review",
+    "url": "https://louderthanwar.com/yuppie-supper-inchindown-the-ghost-wolves-of-galveston-island-single-review/",
+    "publishedAt": "2026-12-07T13:19:40.000Z",
+    "summary": "Leeds band Yuppie Supper release a striking double A-side featuring two contrasting but equally uncompromising tracks in the form of Inchindown and The Ghost Wolves of Galveston Island. Inchindown offsets a distorted, raging punk/metal tirade with an upliftingly defiant chorus – a call to arms for all those labelled from birth. The track throws you […] The post Yuppie Supper: Inchindown / The Ghost Wolves of Galveston Island – Single Review appeared first on Louder Than War.",
+    "image": null
+  },
+  {
     "id": "nme-https://news.google.com/rss/articles/CBMinwFBVV95cUxObXk1Zy15YWM5SEVHMW5DejVRWS0tNExET0ZqRlFKUmswVTdOMEFQUTZpSXRBSFQ1djVYSEE0Q2JKaURaMGJIcXVYZ0w2S2doNl9kdVltR243dUIwYjFSV1lPQUpqVEoyYUV4RlV1TlV1QThjUjBZdU1iTjFEaHBnYVoxc2NzOVNKZmdDYWkwY1VUT2t4OFdqWmpoNE9qR3c?oc=5",
     "source": "nme",
     "title": "Jesse Eisenberg calls out mystery co-star: “He’s just the worst” - NME",
@@ -258,6 +465,15 @@
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUTN3WUNuelROTVp2WmZwQ2JMS3VPRU90UUFwUHY0WVY2cVlCUE1qcGI3MXlycXRxdndnQm5NanljRmRleDY5R0ZrazItOHhiSmlQMGRpbDJKNWZKeUtfVExmTVk1dXdRR3NoUTJHWncwbUxPZmExVEVaOWVZVGRmS2xB?oc=5",
     "publishedAt": "2026-12-07T12:20:59.000Z",
     "summary": "Who’ll be Christmas Number One 2026? NME",
+    "image": null
+  },
+  {
+    "id": "uncut-https://www.uncut.co.uk/features/10cc-rubber-bullets-didnt-make-sense-worked-98996/",
+    "source": "uncut",
+    "title": "“Rubber Bullets”, tape loops and total freedom: How 10cc found their voice",
+    "url": "https://www.uncut.co.uk/features/10cc-rubber-bullets-didnt-make-sense-worked-98996/",
+    "publishedAt": "2026-12-07T12:05:31.000Z",
+    "summary": "Eric Stewart, Kevin Godley and Graham Gouldman remember the band's No 1",
     "image": null
   },
   {
@@ -288,39 +504,21 @@
     "image": null
   },
   {
-    "id": "pitchfork-https://pitchfork.com/story/billie-holiday-and-anuel-aa-pardoned-by-donald-trump/",
-    "source": "pitchfork",
-    "title": "Billie Holiday and Anuel AA Pardoned by Donald Trump",
-    "url": "https://pitchfork.com/story/billie-holiday-and-anuel-aa-pardoned-by-donald-trump/",
-    "publishedAt": "2026-12-06T20:29:56.000Z",
-    "summary": "The jazz legend and the Puerto Rican rapper have been cleared of respective narcotics and gun possession charges",
+    "id": "uncut-https://www.uncut.co.uk/features/mick-ronson-from-ziggy-stardust-to-bob-dylans-rolling-thunder-revue-157423/",
+    "source": "uncut",
+    "title": "Mick Ronson: from Ziggy Stardust to Bob Dylan’s Rolling Thunder Revue",
+    "url": "https://www.uncut.co.uk/features/mick-ronson-from-ziggy-stardust-to-bob-dylans-rolling-thunder-revue-157423/",
+    "publishedAt": "2026-12-07T08:00:00.000Z",
+    "summary": "In 1975, the former Spider From Mars was struggling to rebuild his career. Now read on...",
     "image": null
   },
   {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-latin/milo-j-cover-rolling-stone-en-espanol-1235670338/",
-    "source": "rolling-stone",
-    "title": "Milo J Is Building a Legacy by Honoring Heroes of the Past",
-    "url": "https://www.rollingstone.com/music/music-latin/milo-j-cover-rolling-stone-en-espanol-1235670338/",
-    "publishedAt": "2026-12-06T19:58:00.000Z",
-    "summary": "Argentina's breakout star closes out an extraordinary year of huge wins and ambitious projects, inspired by Latin music’s greatest figures",
-    "image": null
-  },
-  {
-    "id": "pitchfork-https://pitchfork.com/story/godspeed-you-black-emperor-merzbow-nyc-festival-maximum-sound/",
-    "source": "pitchfork",
-    "title": "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
-    "url": "https://pitchfork.com/story/godspeed-you-black-emperor-merzbow-nyc-festival-maximum-sound/",
-    "publishedAt": "2026-12-06T18:17:33.000Z",
-    "summary": "Bill Orcutt, Sarah Davachi, Purelink, and Sunn O))))’s Stephen O'Malley will also play the inaugural event in February",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/al-jardine-live-first-time-mike-love-died-1235670603/",
-    "source": "rolling-stone",
-    "title": "See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death",
-    "url": "https://www.rollingstone.com/music/music-news/al-jardine-live-first-time-mike-love-died-1235670603/",
-    "publishedAt": "2026-12-06T18:13:30.000Z",
-    "summary": "“Nobody’s called me about reforming the Beach Boys,” Jardine recently told Variety. “My band membership is superb, and I would like to take the high road and keep doing that”",
+    "id": "uncut-https://www.uncut.co.uk/features/they-had-songs-photos-and-a-million-streams-none-of-them-were-real-157426/",
+    "source": "uncut",
+    "title": "They had songs, photos and a million streams. But the band wasn’t real",
+    "url": "https://www.uncut.co.uk/features/they-had-songs-photos-and-a-million-streams-none-of-them-were-real-157426/",
+    "publishedAt": "2026-12-07T08:00:00.000Z",
+    "summary": "The rise of AI-generated artists such as The Velvet Sundown is forcing musicians, streaming platforms and listeners to confront uncomfortable questions about creativity, authenticity and the future of music",
     "image": null
   },
   {
@@ -333,24 +531,6 @@
     "image": null
   },
   {
-    "id": "pitchfork-https://pitchfork.com/story/watch-don-toliver-make-his-saturday-night-live-debut/",
-    "source": "pitchfork",
-    "title": "Watch Don Toliver Make His Saturday Night Live Debut",
-    "url": "https://pitchfork.com/story/watch-don-toliver-make-his-saturday-night-live-debut/",
-    "publishedAt": "2026-12-06T16:49:30.000Z",
-    "summary": "The Octane rapper performed “E85,” “Vogue,” and “Are You in Love?” alongside first-time host Amanda Seyfried",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/bob-dylan-i-dont-believe-you-2013-1235670581/",
-    "source": "rolling-stone",
-    "title": "Hear Bob Dylan Perform ‘I Don’t Believe You’ for First Time Since 2013",
-    "url": "https://www.rollingstone.com/music/music-news/bob-dylan-i-dont-believe-you-2013-1235670581/",
-    "publishedAt": "2026-12-06T15:49:15.000Z",
-    "summary": "Playing his first shows at London’s Royal Festival Hall since 1964, Dylan went back to that time period on Saturday by resurrecting an Another Side of Bob Dylan classic",
-    "image": null
-  },
-  {
     "id": "loudwire-https://loudwire.com/zakk-wylde-new-pantera-music/",
     "source": "loudwire",
     "title": "Zakk Wylde Addresses Possibility of New Pantera Music",
@@ -360,57 +540,12 @@
     "image": null
   },
   {
-    "id": "pitchfork-https://pitchfork.com/story/la-monte-young-dies-at-91/",
-    "source": "pitchfork",
-    "title": "La Monte Young Dies at 91",
-    "url": "https://pitchfork.com/story/la-monte-young-dies-at-91/",
-    "publishedAt": "2026-12-06T14:15:17.000Z",
-    "summary": "The avant-garde composer and titan of American minimalism died “peacefully of natural causes” on Friday",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/la-monte-young-dead-obituary-1235500155/",
-    "source": "rolling-stone",
-    "title": "La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91",
-    "url": "https://www.rollingstone.com/music/music-news/la-monte-young-dead-obituary-1235500155/",
-    "publishedAt": "2026-12-06T14:03:06.000Z",
-    "summary": "Musician’s droning compositions profoundly shaped the sound of the latter half of the 20th century",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-features/peter-gabriel-interview-touring-new-music-ai-threat-1235668274/",
-    "source": "rolling-stone",
-    "title": "Peter Gabriel Doesn’t Think AI Will Destroy Mankind: ‘Optimists Tend to Achieve More’",
-    "url": "https://www.rollingstone.com/music/music-features/peter-gabriel-interview-touring-new-music-ai-threat-1235668274/",
-    "publishedAt": "2026-12-06T14:00:00.000Z",
-    "summary": "Gabriel breaks down his new LP o/i, reveals that he’s taking a year off the road, at least, and says that he's already working on a new musical project he’s calling The Brain Show",
-    "image": null
-  },
-  {
     "id": "nme-https://news.google.com/rss/articles/CBMizgFBVV95cUxNR1ZGSVJyZjFXZ1pUbDg2YVZ0OXI0WkYxSjUxTmJhU3JvU0pBSVNXVl9uOWRJbnZLRVZmWEFvUURXM1pUSW5SUWxtaWh1RDRLZXNEWksxRTRVektuZlhNZWN5blJXZUtyS0h5UWo1NlM1US10V285NXg5U0RvWHM3WWpBbm13aVZFZDdCLUdhVVBZT2E3TjFEUlhnQnpaYXJNQVd4ZkRkUkZwV28zT1NWc2pXbHN6T005NDVaYkxTRlNaMlk5ZVotNlAzSFdRQQ?oc=5",
     "source": "nme",
     "title": "Kneecap, Janelle Monáe, Ms. Rachel, Mark Ruffalo and more sign letter to venues accused of rejecting Macklemore's 'Free Palestine Tour' - NME",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR1ZGSVJyZjFXZ1pUbDg2YVZ0OXI0WkYxSjUxTmJhU3JvU0pBSVNXVl9uOWRJbnZLRVZmWEFvUURXM1pUSW5SUWxtaWh1RDRLZXNEWksxRTRVektuZlhNZWN5blJXZUtyS0h5UWo1NlM1US10V285NXg5U0RvWHM3WWpBbm13aVZFZDdCLUdhVVBZT2E3TjFEUlhnQnpaYXJNQVd4ZkRkUkZwV28zT1NWc2pXbHN6T005NDVaYkxTRlNaMlk5ZVotNlAzSFdRQQ?oc=5",
     "publishedAt": "2026-12-06T12:01:10.000Z",
     "summary": "Kneecap, Janelle Monáe, Ms. Rachel, Mark Ruffalo and more sign letter to venues accused of rejecting Macklemore's 'Free Palestine Tour' NME",
-    "image": null
-  },
-  {
-    "id": "nme-https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZzhJTFRORVRyam1udmNvUDNaaldFZ1hXMldqRXJTVDVjQXF4dTg2aERPSGpzMm5wQVN1YmszZ1JNODR3Qzdrbl9UQlFwS1NpVGEyR1dUMmNKV280OHFsaWlGM1llNEFQU1VfM0U2d1JqN041MGI4RVRyX2pNNExOaHlLOEk2SGFjQTltLUtPWjdTZXZIQjlyU0VTWDVJUmoyTXFUaHowRG5Na0Rha0E1eEdKV29ZTlFZeXpQVjdYZHpKS282emRQSDhmcnlBZF9Vd1JXWnA2Yl9Ec0x1X3hDRGJkTkk?oc=5",
-    "source": "nme",
-    "title": "Queens Of The Stone Age's Josh Homme, Depeche Mode's Dave Gahan, Afghan Whigs' Greg Dulli and more for Mark Lanegan tribute concert in Seattle - NME",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZzhJTFRORVRyam1udmNvUDNaaldFZ1hXMldqRXJTVDVjQXF4dTg2aERPSGpzMm5wQVN1YmszZ1JNODR3Qzdrbl9UQlFwS1NpVGEyR1dUMmNKV280OHFsaWlGM1llNEFQU1VfM0U2d1JqN041MGI4RVRyX2pNNExOaHlLOEk2SGFjQTltLUtPWjdTZXZIQjlyU0VTWDVJUmoyTXFUaHowRG5Na0Rha0E1eEdKV29ZTlFZeXpQVjdYZHpKS282emRQSDhmcnlBZF9Vd1JXWnA2Yl9Ec0x1X3hDRGJkTkk?oc=5",
-    "publishedAt": "2026-12-06T10:58:40.000Z",
-    "summary": "Queens Of The Stone Age's Josh Homme, Depeche Mode's Dave Gahan, Afghan Whigs' Greg Dulli and more for Mark Lanegan tribute concert in Seattle NME",
-    "image": null
-  },
-  {
-    "id": "nme-https://news.google.com/rss/articles/CBMinwFBVV95cUxPdmFuZi0xX2hFYnF0aWxmeExXX2lJcWx4SGNWTkdXbEJadEdXMVR3R0ZOSnhlNjB4NWZvaGlveHhVVVNSOVgzSDBaYldhVjZzN3pXaHhQY3pZeDVkVDJUUzRfd3pzeE53ZTIxZTdJdnAwVVdoVUlKdWtEMXU1UWVjNjNUdDdNdEcwdDRJdjlzRUYwdjNSbnhCdjQ2d0h4WTA?oc=5",
-    "source": "nme",
-    "title": "Soulwax release new Christmas jumper in collaboration with Meryll Rogge - NME",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdmFuZi0xX2hFYnF0aWxmeExXX2lJcWx4SGNWTkdXbEJadEdXMVR3R0ZOSnhlNjB4NWZvaGlveHhVVVNSOVgzSDBaYldhVjZzN3pXaHhQY3pZeDVkVDJUUzRfd3pzeE53ZTIxZTdJdnAwVVdoVUlKdWtEMXU1UWVjNjNUdDdNdEcwdDRJdjlzRUYwdjNSbnhCdjQ2d0h4WTA?oc=5",
-    "publishedAt": "2026-12-06T10:48:16.000Z",
-    "summary": "Soulwax release new Christmas jumper in collaboration with Meryll Rogge NME",
     "image": null
   },
   {
@@ -429,15 +564,6 @@
     "url": "https://www.uncut.co.uk/features/alex-chilton-understanding-rocks-misunderstood-genius-157372/",
     "publishedAt": "2026-12-06T08:00:00.000Z",
     "summary": "Friends, collaborators and former lovers look beyond the legend of the Big Star frontman to reveal a fiercely intelligent, contradictory and endlessly fascinating musician",
-    "image": null
-  },
-  {
-    "id": "loudwire-https://loudwire.com/lorna-shore-will-ramos-prank-actual-new-head-tattoo/",
-    "source": "loudwire",
-    "title": "Lorna Shore Singer Cops to Prank, Reveals Actual New Head Tattoo",
-    "url": "https://loudwire.com/lorna-shore-will-ramos-prank-actual-new-head-tattoo/",
-    "publishedAt": "2026-12-05T23:18:02.000Z",
-    "summary": "The Lorna Shore singer revealed the face tattoo on the back of his skull was a prank, but he did actually get a new skull tattoo. Continue reading…",
     "image": null
   },
   {
@@ -465,33 +591,6 @@
     "url": "https://www.uncut.co.uk/features/communes-lsd-and-revolution-the-wild-story-of-amon-duul-ii-157370/",
     "publishedAt": "2026-12-05T08:00:00.000Z",
     "summary": "The remarkable German collective whose boundary-pushing music helped define an era of adventurous rock",
-    "image": null
-  },
-  {
-    "id": "loudwire-https://loudwire.com/william-shatner-tour-dates-2027/",
-    "source": "loudwire",
-    "title": "William Shatner's Metal Band Announces 2027 U.S. Tour Dates",
-    "url": "https://loudwire.com/william-shatner-tour-dates-2027/",
-    "publishedAt": "2026-12-05T00:39:51.000Z",
-    "summary": "Yes, it's the same William Shatner of Star Trek fame who also happens to now have his own metal band. Continue reading…",
-    "image": null
-  },
-  {
-    "id": "pitchfork-https://pitchfork.com/story/you-can-now-watch-an-adrianne-lenker-concert-film-on-youtube/",
-    "source": "pitchfork",
-    "title": "You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
-    "url": "https://pitchfork.com/story/you-can-now-watch-an-adrianne-lenker-concert-film-on-youtube/",
-    "publishedAt": "2026-12-04T21:34:18.000Z",
-    "summary": "Live at Revolution Hall was shot at the same Portland concerts where Lenker recorded her 2025 live album",
-    "image": null
-  },
-  {
-    "id": "pitchfork-https://pitchfork.com/story/watch-carly-rae-jepsen-attempt-to-play-gta-vi/",
-    "source": "pitchfork",
-    "title": "Watch Carly Rae Jepsen Attempt to Play GTA VI",
-    "url": "https://pitchfork.com/story/watch-carly-rae-jepsen-attempt-to-play-gta-vi/",
-    "publishedAt": "2026-12-04T19:35:02.000Z",
-    "summary": "“I only killed one person!”",
     "image": null
   },
   {
@@ -567,48 +666,12 @@
     "image": null
   },
   {
-    "id": "uncut-https://www.uncut.co.uk/features/these-five-little-boxes-changed-rock-music-forever-157052/",
-    "source": "uncut",
-    "title": "These five little boxes changed rock music forever",
-    "url": "https://www.uncut.co.uk/features/these-five-little-boxes-changed-rock-music-forever-157052/",
-    "publishedAt": "2026-12-04T08:00:00.000Z",
-    "summary": "From the Stones and Hendrix to My Bloody Valentine, Radiohead and Mogwai, these humble guitar pedals transformed the sound of modern music",
-    "image": null
-  },
-  {
-    "id": "uncut-https://www.uncut.co.uk/features/was-the-1980s-the-last-great-decade-of-protest-songs-157375/",
-    "source": "uncut",
-    "title": "Was the 1980s the last decade of great protest songs?",
-    "url": "https://www.uncut.co.uk/features/was-the-1980s-the-last-great-decade-of-protest-songs-157375/",
-    "publishedAt": "2026-12-04T08:00:00.000Z",
-    "summary": "From Reagan and Thatcher to apartheid, the Cold War and the miners' strike, few decades inspired as much politically charged music",
-    "image": null
-  },
-  {
-    "id": "louder-than-war-https://louderthanwar.com/the-strokes-to-headline-bst-hyde-park-on-2-july-2027-tickets-on-sale-today/",
-    "source": "louder-than-war",
-    "title": "The Strokes to headline BST Hyde Park on 2 July 2027 – tickets on sale today",
-    "url": "https://louderthanwar.com/the-strokes-to-headline-bst-hyde-park-on-2-july-2027-tickets-on-sale-today/",
-    "publishedAt": "2026-12-03T18:26:02.000Z",
-    "summary": "Another great headliner for BST Hyde Park 2027 – The Strokes will return for the first time in 12 years on Friday 2 July 2027. Supporting will be special guests beabadoobee and Interpol, plus many more artists still to be announced. Tickets go on general sale today, 4 December here. The Strokes recently made their […] The post The Strokes to headline BST Hyde Park on 2 July 2027 – tickets on sale today appeared first on Louder Than War.",
-    "image": null
-  },
-  {
     "id": "kerrang-https://news.google.com/rss/articles/CBMitgFBVV95cUxObFNsTGxhV09iS1FmVFhKaDFVTTU2eUJFR3k3SkY4VXpVbzJSTVV5VVZvQnFUQzNPd2o2OUlKc0ItMHFUYTdWYjVGdG5jQ2MyLXJvYU1Na1dQVnJVcDRMX1FCX3F3Wlh6LTJYT3RLMG1ndjVYeGl3QVdrWGhSakQ3ZTI1aGpwNnRBMGE3Vkw3aWpsNHl1V3l2NHlCTGVQdDg1alJicV9GVWRVUVQ0MkN5Z0tLcWx3dw?oc=5",
     "source": "kerrang",
     "title": "The Distillers announce first album for nearly 24 years, Prey, along with new single, Black Daffodils - Kerrang!",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObFNsTGxhV09iS1FmVFhKaDFVTTU2eUJFR3k3SkY4VXpVbzJSTVV5VVZvQnFUQzNPd2o2OUlKc0ItMHFUYTdWYjVGdG5jQ2MyLXJvYU1Na1dQVnJVcDRMX1FCX3F3Wlh6LTJYT3RLMG1ndjVYeGl3QVdrWGhSakQ3ZTI1aGpwNnRBMGE3Vkw3aWpsNHl1V3l2NHlCTGVQdDg1alJicV9GVWRVUVQ0MkN5Z0tLcWx3dw?oc=5",
     "publishedAt": "2026-12-03T17:14:37.000Z",
     "summary": "The Distillers announce first album for nearly 24 years, Prey, along with new single, Black Daffodils Kerrang!",
-    "image": null
-  },
-  {
-    "id": "uncut-https://www.uncut.co.uk/reviews/roger-daltrey-paul-weller-robert-plant-all-star-tribute-to-whispering-bob-harris-157390/",
-    "source": "uncut",
-    "title": "Roger Daltrey, Paul Weller and Robert Plant light up all-star tribute to ‘Whispering’ Bob Harris",
-    "url": "https://www.uncut.co.uk/reviews/roger-daltrey-paul-weller-robert-plant-all-star-tribute-to-whispering-bob-harris-157390/",
-    "publishedAt": "2026-12-03T14:39:49.000Z",
-    "summary": "The first of two shows at the Albert Hall reveal the depth of affection for this broadcasting legend",
     "image": null
   },
   {
@@ -621,33 +684,6 @@
     "image": null
   },
   {
-    "id": "louder-than-war-https://louderthanwar.com/peirc3-bonesfeathers-album-review/",
-    "source": "louder-than-war",
-    "title": "PEIRC3: bones&feathers – Album Review",
-    "url": "https://louderthanwar.com/peirc3-bonesfeathers-album-review/",
-    "publishedAt": "2026-12-03T13:41:37.000Z",
-    "summary": "Massachusetts-based multidisciplinary artist PEiRC3 is challenging the conventions of modern music consumption with bones&feathers, an ambitious concept album and visual project combining experimental music, independent filmmaking, handmade puppetry and elaborate costume design. Released outside the traditional streaming ecosystem through Bandcamp and physical formats, including CD and vinyl, the project makes a deliberate statement about artistic […] The post PEIRC3: bones&feathers – Album Review appeared first on Louder Than War.",
-    "image": null
-  },
-  {
-    "id": "louder-than-war-https://louderthanwar.com/the-temperance-movement-the-o2-forum-kentish-town-london-live-review/",
-    "source": "louder-than-war",
-    "title": "The Temperance Movement: The O2 Forum, Kentish Town, London – Live Review",
-    "url": "https://louderthanwar.com/the-temperance-movement-the-o2-forum-kentish-town-london-live-review/",
-    "publishedAt": "2026-12-03T12:03:48.000Z",
-    "summary": "The Temperance Movement The O2 Forum Kentish Town, London 1st December 2026 The Temperance Movement bring their new (oldish) line-up and latest album release, New Promise Land Incorporated, to the newish (old) O2 Forum Kentish Town for the final night of their Let It All Out tour. Simon Reed heads down to re-live a few […] The post The Temperance Movement: The O2 Forum, Kentish Town, London – Live Review appeared first on Louder Than War.",
-    "image": null
-  },
-  {
-    "id": "louder-than-war-https://louderthanwar.com/black-powder-merchants-bonny-freak-shake-ep-review/",
-    "source": "louder-than-war",
-    "title": "Black Powder Merchants: Bonny Freak Shake – EP Review",
-    "url": "https://louderthanwar.com/black-powder-merchants-bonny-freak-shake-ep-review/",
-    "publishedAt": "2026-12-03T11:45:06.000Z",
-    "summary": "With invites to the obligatory Christmas office party landing in inboxes across the land, it’s time to shake off the winter blues with a little festive rock & roll. Black Powder Merchants first came ashore three years ago with a series of road-tested bangers and a suitably explosive debut album. Since then, they’ve have been […] The post Black Powder Merchants: Bonny Freak Shake – EP Review appeared first on Louder Than War.",
-    "image": null
-  },
-  {
     "id": "kerrang-https://news.google.com/rss/articles/CBMic0FVX3lxTE5oMFhlNEFFeXBVMTF0MERvR2ZJbU56NFQ2OFQ5SXJ5cFp5QkFzTjRDUE0tYUxZaGdsVDZZNExaUEUzbXZzeTI2OVBIeVpsb1hJdFltekxacFQtMW9BTXlLNnhWZUNwQWhkOTBZdUtfMk13TTg?oc=5",
     "source": "kerrang",
     "title": "MOTHICA shares cinematic new single, Ivory - Kerrang!",
@@ -657,39 +693,12 @@
     "image": null
   },
   {
-    "id": "uncut-https://www.uncut.co.uk/features/introducing-the-new-uncut-bowie-essential-2027-preview-television-willie-nelson-lemonheads-and-more-157387/",
-    "source": "uncut",
-    "title": "Introducing the new Uncut: Bowie, essential 2027 Preview, Television, Willie Nelson, Lemonheads and more!",
-    "url": "https://www.uncut.co.uk/features/introducing-the-new-uncut-bowie-essential-2027-preview-television-willie-nelson-lemonheads-and-more-157387/",
-    "publishedAt": "2026-12-03T11:32:29.000Z",
-    "summary": "Plus a 15-track new music CD, Peter Murphy, Throwing Muses, The Go-Gos and Jean Michel-Jarre",
-    "image": null
-  },
-  {
     "id": "kerrang-https://news.google.com/rss/articles/CBMidEFVX3lxTFA0THRmMENXdzNGYlM1ZDNhc0gxckZxc0phVVhucHRUc0YzWVBfVF9UMXExN2UyNjdNem92a01ibVd6NFpsZVdnNzlyMFpqRGFEdzlsSnJ4d1BPMWFBOGRZVVAyN0RrWWNlX2R0NnJzT0p0bjFV?oc=5",
     "source": "kerrang",
     "title": "Album review: HANABIE. – UMAMI - Kerrang!",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0THRmMENXdzNGYlM1ZDNhc0gxckZxc0phVVhucHRUc0YzWVBfVF9UMXExN2UyNjdNem92a01ibVd6NFpsZVdnNzlyMFpqRGFEdzlsSnJ4d1BPMWFBOGRZVVAyN0RrWWNlX2R0NnJzT0p0bjFV?oc=5",
     "publishedAt": "2026-12-03T11:29:18.000Z",
     "summary": "Album review: HANABIE. – UMAMI Kerrang!",
-    "image": null
-  },
-  {
-    "id": "uncut-https://www.uncut.co.uk/features/judee-sill-the-tragic-story-of-one-of-the-1970s-greatest-songwriters-157353/",
-    "source": "uncut",
-    "title": "Judee Sill: the tragic story of one of the 1970s’ greatest songwriters",
-    "url": "https://www.uncut.co.uk/features/judee-sill-the-tragic-story-of-one-of-the-1970s-greatest-songwriters-157353/",
-    "publishedAt": "2026-12-03T08:00:00.000Z",
-    "summary": "She endured a life of crime, loss and addiction before creating some of the most beautiful and overlooked music of the decade",
-    "image": null
-  },
-  {
-    "id": "uncut-https://www.uncut.co.uk/features/the-most-valuable-gig-posters-you-might-have-on-your-garage-wall-157130/",
-    "source": "uncut",
-    "title": "The most valuable gig posters you might have on your garage wall",
-    "url": "https://www.uncut.co.uk/features/the-most-valuable-gig-posters-you-might-have-on-your-garage-wall-157130/",
-    "publishedAt": "2026-12-03T08:00:00.000Z",
-    "summary": "From Beatlemania and Altamont to Buddy Holly's final tour and the psychedelic ballrooms of San Francisco, these are the concert posters collectors will pay a fortune to own",
     "image": null
   },
   {
@@ -708,15 +717,6 @@
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMFdHME12Q1Jpa3E3bnVyTWhBdG5sTXVYU1FIMEpfYy1qdVJ5aml1bUlxMFY3aWUzYTQ3bVZtWTViYWNqY21OSzQxLXJXOVZGcklXUjlYLVZJSDhKN3VsS2I4eUV2dU9DcTROSVRGTG5zdjdFcEREZTgzdThsbThObFNSSE9oZG5sN2F5R1FFaFhNdGFNY1F5RExyQzJGZzFNSFl5ZDRiVkxUYW96QTZKaVFIVEt5eTBocHpRUHR1R1ZPNzJWQXp3R2piNlZkVDRSazM1RllJSEVTbTNOb3hiWg?oc=5",
     "publishedAt": "2026-12-02T11:45:22.000Z",
     "summary": "“You reach a point where you either pick up a microphone or a brick”:… Kerrang!",
-    "image": null
-  },
-  {
-    "id": "kerrang-https://news.google.com/rss/articles/CBMipgJBVV95cUxOM2M4Q1FCMEQwM01fWE9Pb2wzSGt0VmFkb2dtRFVNa2ZWbGxwRm1FXzV3cDU1SUwxV1FxTXM0aFVGbm9CS2N3eXhWWXVwMVhib3Y3R29TWndVUlBCbUFiY1JFRmZkdjRrYlNjZGJjNXc3SHRfcWltMjY5TDlPS0pHOU1vZEIwaXF2RUctYWNFMlNEX0JDTkxOU3dtTlh0Z09wTE5mbm9rTE9CSVh3S05KYnZXNjRlSmNqMkZmMWRST3lKYXUyR3RURVNQdHpjaGVnMGotSGpuM1JuYmgtZjRUVm5jeTM5WUQwTGt6RXBDdzJFVi14cVNReFp2VnJDLTROSTBvTElOZ2JtTW4xSV9kQXlRMWFVVTVMWGxGcWtQWTFQN2tzQlE?oc=5",
-    "source": "kerrang",
-    "title": "Enter Shikari announce huge 20-year celebration show in Manchester with stacked supporting line-up - Kerrang!",
-    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOM2M4Q1FCMEQwM01fWE9Pb2wzSGt0VmFkb2dtRFVNa2ZWbGxwRm1FXzV3cDU1SUwxV1FxTXM0aFVGbm9CS2N3eXhWWXVwMVhib3Y3R29TWndVUlBCbUFiY1JFRmZkdjRrYlNjZGJjNXc3SHRfcWltMjY5TDlPS0pHOU1vZEIwaXF2RUctYWNFMlNEX0JDTkxOU3dtTlh0Z09wTE5mbm9rTE9CSVh3S05KYnZXNjRlSmNqMkZmMWRST3lKYXUyR3RURVNQdHpjaGVnMGotSGpuM1JuYmgtZjRUVm5jeTM5WUQwTGt6RXBDdzJFVi14cVNReFp2VnJDLTROSTBvTElOZ2JtTW4xSV9kQXlRMWFVVTVMWGxGcWtQWTFQN2tzQlE?oc=5",
-    "publishedAt": "2026-12-01T19:20:05.000Z",
-    "summary": "Enter Shikari announce huge 20-year celebration show in Manchester with stacked supporting line-up Kerrang!",
     "image": null
   }
 ]
