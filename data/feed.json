@@ -1,5 +1,311 @@
 [
   {
+    "id": "nme-https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVlByb0RxSUxEa3RPMmFzUGIzVUZQRWIweWNDeGtUNEgtMUpWcmQ2aXplUmdBc3lySkRIQzZDU0d0TFdfVnJLTllIU0ZqVVZHd1pjNk1UcVFEcldaT0I4Qm1ELVVjNVJkSWV4QXZWeldnV3BQUklIemYyaUU0eGNpTE5rNDBlYlJpVG85ZGpUSVlTUnN2Q2RzREVHdUdvTmhRa1FtVTJmXzhxVVk?oc=5",
+    "source": "nme",
+    "title": "Dua Lipa allowed to sue Samsung for putting her photo on millions of TV boxes - NME",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVlByb0RxSUxEa3RPMmFzUGIzVUZQRWIweWNDeGtUNEgtMUpWcmQ2aXplUmdBc3lySkRIQzZDU0d0TFdfVnJLTllIU0ZqVVZHd1pjNk1UcVFEcldaT0I4Qm1ELVVjNVJkSWV4QXZWeldnV3BQUklIemYyaUU0eGNpTE5rNDBlYlJpVG85ZGpUSVlTUnN2Q2RzREVHdUdvTmhRa1FtVTJmXzhxVVk?oc=5",
+    "publishedAt": "2026-12-17T21:33:45.000Z",
+    "summary": "Dua Lipa allowed to sue Samsung for putting her photo on millions of TV boxes NME",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/pro/50-cent-lawsuit-floyd-mayweather-instagram-trolling/",
+    "source": "billboard",
+    "title": "50 Cent Sued by Floyd Mayweather Over Instagram Post: ‘Crossed the Line from Trolling’",
+    "url": "https://www.billboard.com/pro/50-cent-lawsuit-floyd-mayweather-instagram-trolling/",
+    "publishedAt": "2026-12-17T21:29:16.000Z",
+    "summary": "The boxer claims 50 Cent went beyond the bounds of free speech by posting photos of his passport and confidential IRS communications.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/lists/miles-davis-archive-acquired-ny-public-library-music-deals/",
+    "source": "billboard",
+    "title": "The Deals: Miles Davis Archive Acquired by NY Performing Arts Library; Make Wake Launches Sports Management Division",
+    "url": "https://www.billboard.com/lists/miles-davis-archive-acquired-ny-public-library-music-deals/",
+    "publishedAt": "2026-12-17T21:22:45.000Z",
+    "summary": "Other recent deals include ATC Music Group's acquisition of One Media iP and the announcement of three new Live Nation venues globally.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/rb-hip-hop/young-thug-jay-z-remembered-1236409594/",
+    "source": "billboard",
+    "title": "Young Thug Says He’d Rather Be Jay-Z Than Nas: ‘But Not Because of Money’",
+    "url": "https://www.billboard.com/music/rb-hip-hop/young-thug-jay-z-remembered-1236409594/",
+    "publishedAt": "2026-12-17T21:19:36.000Z",
+    "summary": "The Atlanta rapper spoke with DJ Whoo Kid about what he wants to be remembered for.",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/michael-stipe-new-song-im-the-charge-solo-album-1235678498/",
+    "source": "rolling-stone",
+    "title": "Michael Stipe Previews New Song ‘I’m the Charge,’ Launches Website",
+    "url": "https://www.rollingstone.com/music/music-news/michael-stipe-new-song-im-the-charge-solo-album-1235678498/",
+    "publishedAt": "2026-12-17T21:11:49.000Z",
+    "summary": "The former R.E.M. singer says he's still adding to his debut solo album and cancels a New Year's Eve single release",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/country/dolly-parton-grand-marshal-2027-rose-parade-1236409442/",
+    "source": "billboard",
+    "title": "Dolly Parton Posthumously Named Grand Marshal For 2027 Rose Parade: ‘No One Ever Made the World Feel More Welcome’",
+    "url": "https://www.billboard.com/music/country/dolly-parton-grand-marshal-2027-rose-parade-1236409442/",
+    "publishedAt": "2026-12-17T21:11:21.000Z",
+    "summary": "The parade will kick off Jan. 1 in Pasadena, California.",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/james-taylor-massachusetts-home-burned-down-fire-total-loss-1235678460/",
+    "source": "rolling-stone",
+    "title": "James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’",
+    "url": "https://www.rollingstone.com/music/music-news/james-taylor-massachusetts-home-burned-down-fire-total-loss-1235678460/",
+    "publishedAt": "2026-12-17T21:07:39.000Z",
+    "summary": "\"We are so grateful that no one was injured,\" singer-songwriter wrote Thursday. \"What felt like such a loss is also a gift and a blessing\"",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/pro/warburg-pincus-and-iconiq-partner-with-justin-kalifowitz/",
+    "source": "billboard",
+    "title": "Warburg Pincus and ICONIQ Partner with Justin Kalifowitz for Music, Entertainment Investments",
+    "url": "https://www.billboard.com/pro/warburg-pincus-and-iconiq-partner-with-justin-kalifowitz/",
+    "publishedAt": "2026-12-17T21:03:15.000Z",
+    "summary": "The strategic partnership is launching with an initial $1 billion to invest in the \"culture economy,\" according to The Wall Street Journal.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/culture/product-recommendations/where-to-watch-2026-jingle-ball-holiday-special-free-online-1236408613/",
+    "source": "billboard",
+    "title": "Olivia Rodrigo, Jonas Brothers, Sombr & Hilary Duff Featured in the 2026 Jingle Ball Special: Where to Watch Free Online",
+    "url": "https://www.billboard.com/culture/product-recommendations/where-to-watch-2026-jingle-ball-holiday-special-free-online-1236408613/",
+    "publishedAt": "2026-12-17T21:00:00.000Z",
+    "summary": "The 2026 Jingle Ball Holiday Special airs tonight (Thursday, Dec. 17) at 8 p.m. ET/PT, with several streaming platforms offering free trials.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/pop/jason-momoa-jimmy-fallon-katseye-dune-1236409550/",
+    "source": "billboard",
+    "title": "Jason Momoa and Jimmy Fallon Headbanged to KATSEYE on ‘The Tonight Show’",
+    "url": "https://www.billboard.com/music/pop/jason-momoa-jimmy-fallon-katseye-dune-1236409550/",
+    "publishedAt": "2026-12-17T20:46:48.000Z",
+    "summary": "The actor and late night host rocked out to \"Hootie Frutti.\"",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/video/olivia-rodrigo-hilary-duff-raye-light-up-2026-jingle-ball/",
+    "source": "billboard",
+    "title": "Olivia Rodrigo, Hilary Duff, RAYE & More Light Up the 2026 Jingle Ball in L.A. | All Access",
+    "url": "https://www.billboard.com/video/olivia-rodrigo-hilary-duff-raye-light-up-2026-jingle-ball/",
+    "publishedAt": "2026-12-17T20:00:00.000Z",
+    "summary": "This is partner content. Jingle Ball 2026 in L.A. was star studded with RAYE, Hilary Duff, Olivia Rodrigo, 82MAJOR and more taking the stage for the night. Watch JYT fanboy over 82MAJOR, Stella Lefty bring the jolly to the holiday season and more! Presented by Capital One. JYT: We’re doing a little bit of a […]",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/lists/best-rb-albums-2026/",
+    "source": "billboard",
+    "title": "The 25 Best R&B Albums of 2026: Staff Picks",
+    "url": "https://www.billboard.com/lists/best-rb-albums-2026/",
+    "publishedAt": "2026-12-17T19:58:36.000Z",
+    "summary": "Billboard reveals its choices for the best R&B albums in what was a bountiful year for the genre.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/country/country-music-biggest-stories-2026-1236409559/",
+    "source": "billboard",
+    "title": "Ella Langley, Dolly Parton: Country’s Two Biggest Stories Of 2026",
+    "url": "https://www.billboard.com/music/country/country-music-biggest-stories-2026-1236409559/",
+    "publishedAt": "2026-12-17T19:43:58.000Z",
+    "summary": "In this week's Country Update, Ella Langley broke records on the Billboard Hot 100 and country music remembers icon Dolly Parton in the biggest stories of 2026.",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/stevie-wonder-martin-luther-king-jr-day-documentary-1235678396/",
+    "source": "rolling-stone",
+    "title": "Stevie Wonder’s Fight to Establish Martin Luther King Jr. Day to Be New Documentary",
+    "url": "https://www.rollingstone.com/music/music-news/stevie-wonder-martin-luther-king-jr-day-documentary-1235678396/",
+    "publishedAt": "2026-12-17T19:42:35.000Z",
+    "summary": "The film chronicles how the Motown legend turned his 1980 song “Happy Birthday” into a civil rights anthem",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/keith-richards-letter-tony-blair-uk-role-iraq-war-1235678318/",
+    "source": "rolling-stone",
+    "title": "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
+    "url": "https://www.rollingstone.com/music/music-news/keith-richards-letter-tony-blair-uk-role-iraq-war-1235678318/",
+    "publishedAt": "2026-12-17T19:18:18.000Z",
+    "summary": "\"Tony, you must now stick to your guns!\" Rolling Stones guitarist wrote to then-British prime minister in 2003, hours after band's Tokyo concert. \"Someone has to do it!\"",
+    "image": null
+  },
+  {
+    "id": "loudwire-https://loudwire.com/best-metal-album-2026/",
+    "source": "loudwire",
+    "title": "The Best Metal Album of 2026 - Chat Pile, 'Who Loves the Sun'",
+    "url": "https://loudwire.com/best-metal-album-2026/",
+    "publishedAt": "2026-12-17T18:58:36.000Z",
+    "summary": "Loudwire crowns the Oklahoma sludge four-piece with this year's best album. Continue reading…",
+    "image": null
+  },
+  {
+    "id": "loudwire-https://loudwire.com/rock-metal-bands-disbanded-reunited-2026/",
+    "source": "loudwire",
+    "title": "27 Rock + Metal Bands Who Disbanded (And 15 Who Reunited) in 2026",
+    "url": "https://loudwire.com/rock-metal-bands-disbanded-reunited-2026/",
+    "publishedAt": "2026-12-17T18:39:54.000Z",
+    "summary": "The departures and returns of some of the biggest names in rock in metal in 2026. Continue reading…",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/phoebe-bridgers-electric-lady-1235678126/",
+    "source": "rolling-stone",
+    "title": "Watch Phoebe Bridgers Reimagine ‘Lost Weekend’ Tracks in Ethereal ‘Live at Electric Lady’ Set",
+    "url": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-electric-lady-1235678126/",
+    "publishedAt": "2026-12-17T17:47:21.000Z",
+    "summary": "Joined by Caroline Shaw, Christian Lee Hutson, and the Brooklyn Youth Chorus, the singer-songwriter stripped back three songs from the Grammy-nominated album she recorded there",
+    "image": null
+  },
+  {
+    "id": "pitchfork-https://pitchfork.com/story/did-busta-rhymes-really-find-a-secret-j-dilla-and-dangelo-song/",
+    "source": "pitchfork",
+    "title": "Did Busta Rhymes Really Find a Secret J Dilla and D’Angelo Song?",
+    "url": "https://pitchfork.com/story/did-busta-rhymes-really-find-a-secret-j-dilla-and-dangelo-song/",
+    "publishedAt": "2026-12-17T17:31:56.000Z",
+    "summary": "The rapper says his Grammy-nominated single “This Woman” was produced by the late Detroit beatmaker. D’Angelo’s longtime collaborators say otherwise",
+    "image": null
+  },
+  {
+    "id": "pitchfork-https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/",
+    "source": "pitchfork",
+    "title": "Aphex Twin’s Authorized Biography Coming Next Year",
+    "url": "https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/",
+    "publishedAt": "2026-12-17T17:17:49.000Z",
+    "summary": "Quietus editor John Doran is behind Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/jimmy-jam-terry-lewis-recording-academy-grammy-week-1235678131/",
+    "source": "rolling-stone",
+    "title": "Jimmy Jam and Terry Lewis to Be Honored by Recording Academy During Grammy Week",
+    "url": "https://www.rollingstone.com/music/music-news/jimmy-jam-terry-lewis-recording-academy-grammy-week-1235678131/",
+    "publishedAt": "2026-12-17T16:57:27.000Z",
+    "summary": "The hitmaking duo, up for a Grammy for their work with Busta Rhymes and J Dilla, will be celebrated for more than four decades of shaping pop and R&B",
+    "image": null
+  },
+  {
+    "id": "nme-https://news.google.com/rss/articles/CBMivgFBVV95cUxOSVhLaUdrSEdwekVPdlFKdVlqMVpTNDRNWXZNNTBXUllqa3JpMzVZcWRzMkotSUdaV0N4LU0wR3hDR0J0MjllajJVRFdfVGxDLUI4anFFTnBZLXZXaHV6SHNsdFBPaVgyanFnM0ZJb0JXcW5URlVISzhXMnVMTEktTk1VR1RYVldDbjNXZ081ckNOVVhZYTk0TEZTU0lyaGlzS20wN29qZkRXQTVvOElFLWk1S3p4ZnE3WERrOVFB?oc=5",
+    "source": "nme",
+    "title": "Sex Pistols feat. Frank Carter final shows to go ahead with Steve Jones \"raring to go\" after hospitalisation - NME",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSVhLaUdrSEdwekVPdlFKdVlqMVpTNDRNWXZNNTBXUllqa3JpMzVZcWRzMkotSUdaV0N4LU0wR3hDR0J0MjllajJVRFdfVGxDLUI4anFFTnBZLXZXaHV6SHNsdFBPaVgyanFnM0ZJb0JXcW5URlVISzhXMnVMTEktTk1VR1RYVldDbjNXZ081ckNOVVhZYTk0TEZTU0lyaGlzS20wN29qZkRXQTVvOElFLWk1S3p4ZnE3WERrOVFB?oc=5",
+    "publishedAt": "2026-12-17T16:56:07.000Z",
+    "summary": "Sex Pistols feat. Frank Carter final shows to go ahead with Steve Jones \"raring to go\" after hospitalisation NME",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/harvey-goldsmith-live-aid-concert-promoter-dead-obit-1235678044/",
+    "source": "rolling-stone",
+    "title": "Harvey Goldsmith, Famed British Concert Promoter and Live Aid Organizer, Dead at 80",
+    "url": "https://www.rollingstone.com/music/music-news/harvey-goldsmith-live-aid-concert-promoter-dead-obit-1235678044/",
+    "publishedAt": "2026-12-17T16:21:43.000Z",
+    "summary": "“Harvey was one of the cornerstones of the U.K. music scene, working with some of the greatest British rock bands of all time,” rep says after pioneering promoter dies following brief illness",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-features/real-young-lazy-horse-conquer-the-world-1235677346/",
+    "source": "rolling-stone",
+    "title": "Real Young and Lazy Horse Are Ready to Conquer the World",
+    "url": "https://www.rollingstone.com/music/music-features/real-young-lazy-horse-conquer-the-world-1235677346/",
+    "publishedAt": "2026-12-17T15:53:24.000Z",
+    "summary": "After a decade of under-the-radar gigs in New York City, the ultimate Neil Young and Crazy Horse tribute band is headed to Australia before spreading out across the United States",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-final-2026-shows-happening-1235677992/",
+    "source": "rolling-stone",
+    "title": "Sex Pistols’ Steve Jones ‘Raring to Go’ After Hospitalization, Band’s Final 2026 Gigs Happening",
+    "url": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-final-2026-shows-happening-1235677992/",
+    "publishedAt": "2026-12-17T15:34:16.000Z",
+    "summary": "After guitarist’s “health issue” forced the cancellation of two of final four shows with Frank Carter, punk band will play tour’s last two gigs in London this weekend",
+    "image": null
+  },
+  {
+    "id": "loudwire-https://loudwire.com/clown-new-clips-music-slipknot/",
+    "source": "loudwire",
+    "title": "Did Clown Just Tease 2 Bits of New Slipknot Music?",
+    "url": "https://loudwire.com/clown-new-clips-music-slipknot/",
+    "publishedAt": "2026-12-17T15:27:54.000Z",
+    "summary": "Clown shared two clips of ominous music on his social media but it's unclear whether it's new Slipknot material or something else. Continue reading…",
+    "image": null
+  },
+  {
+    "id": "loudwire-https://loudwire.com/sebastian-bach-early-fan-metallica/",
+    "source": "loudwire",
+    "title": "How Sebastian Bach Became an Early Fan of Metallica",
+    "url": "https://loudwire.com/sebastian-bach-early-fan-metallica/",
+    "publishedAt": "2026-12-17T15:13:38.000Z",
+    "summary": "'Kill 'Em All' grabbed Sebastian Bach's attention for one specific reason when he first saw the record. Continue reading…",
+    "image": null
+  },
+  {
+    "id": "kerrang-https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFVuQTg2V0tBaVh0QnBRU3hIZ3hLa1k5Y3BTYzliLXh3enl1MklsdVFrc1I3Zm1sT19RQUdUd3NIbnVSQ1cxZ25uZG1OUzltTEZCMkJ0QU5faFQzSDVscEFGLU5SXzNTVHE3U1NVQm90NU1EdHBsWkNlclZuR214aUlfNVJPalB3Sk8tc2NMbGMyTXNlV1BkOWpqN0ZDaWZfYmc?oc=5",
+    "source": "kerrang",
+    "title": "Live review: The Darkness, London The O2 - Kerrang!",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFVuQTg2V0tBaVh0QnBRU3hIZ3hLa1k5Y3BTYzliLXh3enl1MklsdVFrc1I3Zm1sT19RQUdUd3NIbnVSQ1cxZ25uZG1OUzltTEZCMkJ0QU5faFQzSDVscEFGLU5SXzNTVHE3U1NVQm90NU1EdHBsWkNlclZuR214aUlfNVJPalB3Sk8tc2NMbGMyTXNlV1BkOWpqN0ZDaWZfYmc?oc=5",
+    "publishedAt": "2026-12-17T15:07:24.000Z",
+    "summary": "Live review: The Darkness, London The O2 Kerrang!",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-features/beabadoobee-pylon-tour-cats-next-album-1235674333/",
+    "source": "rolling-stone",
+    "title": "Beabadoobee: ‘I Didn’t Have to Play Some Silly Game’",
+    "url": "https://www.rollingstone.com/music/music-features/beabadoobee-pylon-tour-cats-next-album-1235674333/",
+    "publishedAt": "2026-12-17T15:00:00.000Z",
+    "summary": "She’s carved out her own lane as a 21st-century rock star — and she just had her biggest year yet. She opens up about songwriting, her Filipino roots, her beloved cats, and much more",
+    "image": null
+  },
+  {
+    "id": "loudwire-https://loudwire.com/paradise-lost-splitting-up-social-media-speculation/",
+    "source": "loudwire",
+    "title": "Paradise Lost Singer Addresses Retirement Talk + 2027 Tour",
+    "url": "https://loudwire.com/paradise-lost-splitting-up-social-media-speculation/",
+    "publishedAt": "2026-12-17T14:05:47.000Z",
+    "summary": "Paradise Lost singer Nick Holmes has addressed the retirement rumors caused by the band's cryptic 2027 tour tease. Continue reading…",
+    "image": null
+  },
+  {
+    "id": "loudwire-https://loudwire.com/songs-guns-n-roses-not-play-since-1990s/",
+    "source": "loudwire",
+    "title": "The 10 Songs Guns N' Roses Haven't Played Live Since the '90s",
+    "url": "https://loudwire.com/songs-guns-n-roses-not-play-since-1990s/",
+    "publishedAt": "2026-12-17T14:05:00.000Z",
+    "summary": "There are 10 songs Guns N' Roses haven't played live since at least the '90s from 'GN'R Lies,' 'Use Your Illusion I' and 'Use Your Illusion II.' Continue reading…",
+    "image": null
+  },
+  {
+    "id": "nme-https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVFrQnNadXdBczQ5eHFNOVl4T2w2aF9saDQ0dWxaVTNlU1NXaWRBVGV0TDI1RXlRdXB3a0kzUjhkQkNqak9JWjFJcXNJTWF2LWNlVG9LUWRKU0RtMTFSZjdnY1F0ckJSbU9icGZET3JJZ3U0Y0JOVHBmc042T3RNdWpiMHQzLVBST1BQZ1g1NGlhN1Q1dEE?oc=5",
+    "source": "nme",
+    "title": "Russo Brothers respond to ‘Avengers: Doomsday’ backlash: “We didn’t come back for safe” - NME",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVFrQnNadXdBczQ5eHFNOVl4T2w2aF9saDQ0dWxaVTNlU1NXaWRBVGV0TDI1RXlRdXB3a0kzUjhkQkNqak9JWjFJcXNJTWF2LWNlVG9LUWRKU0RtMTFSZjdnY1F0ckJSbU9icGZET3JJZ3U0Y0JOVHBmc042T3RNdWpiMHQzLVBST1BQZ1g1NGlhN1Q1dEE?oc=5",
+    "publishedAt": "2026-12-17T12:59:53.000Z",
+    "summary": "Russo Brothers respond to ‘Avengers: Doomsday’ backlash: “We didn’t come back for safe” NME",
+    "image": null
+  },
+  {
+    "id": "kerrang-https://news.google.com/rss/articles/CBMioAFBVV95cUxPckFacUtkbXY4NmpiaWI0VU9NbVZjV1JEQjYxaE94ZU10c2RraFN1RGVzY2pLaHdGZThUMENlUzFDWS1qVUpmZ1RaQXJQb3ZMOW4zVnNoZHZZWUIzU3NtVzROOUsyZkpQOWFldFFwbUJ0bjdzSXl6MVctNGRTREFpUXJwNlJ1UVF1ejBPel96S3dWTl9YamNLekQyNmZ5STNU?oc=5",
+    "source": "kerrang",
+    "title": "Film review: Avengers: Doomsday - Kerrang!",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPckFacUtkbXY4NmpiaWI0VU9NbVZjV1JEQjYxaE94ZU10c2RraFN1RGVzY2pLaHdGZThUMENlUzFDWS1qVUpmZ1RaQXJQb3ZMOW4zVnNoZHZZWUIzU3NtVzROOUsyZkpQOWFldFFwbUJ0bjdzSXl6MVctNGRTREFpUXJwNlJ1UVF1ejBPel96S3dWTl9YamNLekQyNmZ5STNU?oc=5",
+    "publishedAt": "2026-12-17T11:47:23.000Z",
+    "summary": "Film review: Avengers: Doomsday Kerrang!",
+    "image": null
+  },
+  {
+    "id": "nme-https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTUZNQmxTdk5GdC1BdXhzNC1UUmJuVTNGLVZPOUJ0Zm0wdGc4SjU1ZHZEN0EtM3FoVjBzcm9sU0dvOGJRUlFBM21Dbk5QaUxCUGxkRFEwZ0xMaWhqWDJBQ2xvRU5SakUzSXNVcUNBekN3QUlPUUROcEh3T2NrN0RfbHZGV01ReFI3VkVMekxLNVA4MVRxU0RsNl9SR2ktYjlGM2IwZ1UxX0M2OGs4dFpDeGRVTDUwVWlsUTBmYkhDVWFCNFU?oc=5",
+    "source": "nme",
+    "title": "Doechii responds to Gotye’s ‘Anxiety’ sample copyright lawsuit and blames Capitol Records - NME",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTUZNQmxTdk5GdC1BdXhzNC1UUmJuVTNGLVZPOUJ0Zm0wdGc4SjU1ZHZEN0EtM3FoVjBzcm9sU0dvOGJRUlFBM21Dbk5QaUxCUGxkRFEwZ0xMaWhqWDJBQ2xvRU5SakUzSXNVcUNBekN3QUlPUUROcEh3T2NrN0RfbHZGV01ReFI3VkVMekxLNVA4MVRxU0RsNl9SR2ktYjlGM2IwZ1UxX0M2OGs4dFpDeGRVTDUwVWlsUTBmYkhDVWFCNFU?oc=5",
+    "publishedAt": "2026-12-17T11:44:17.000Z",
+    "summary": "Doechii responds to Gotye’s ‘Anxiety’ sample copyright lawsuit and blames Capitol Records NME",
+    "image": null
+  },
+  {
     "id": "kerrang-https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM0dibGlGUmxyak1iczhLZm5fMUN5ZTRMbmplNHVEVEVZRkV0bTBWUEJjWHVmTU9IWmhTT0pvYm9pQ29LQ3V3eWtwNnZBRDRXZTV5Umd5WFhxLWZsU1Bxc3gwV2RTVWdHZ2pDWFZ1WUhlQXNjRy1LLS05Q0tvajA1bG9heWplNkVVZTBBUW5wMDA4ZmhKazBrT29fS0xwRHZRemd2dl9BbDhVX0U?oc=5",
     "source": "kerrang",
     "title": "Live review: Green Lung, London Roundhouse - Kerrang!",
@@ -54,15 +360,6 @@
     "image": null
   },
   {
-    "id": "billboard-https://www.billboard.com/pro/larissa-lambert-global-publishing-deal-bmg/",
-    "source": "billboard",
-    "title": "Larissa Lambert Lands Global Publishing Deal With BMG",
-    "url": "https://www.billboard.com/pro/larissa-lambert-global-publishing-deal-bmg/",
-    "publishedAt": "2026-12-17T10:40:20.000Z",
-    "summary": "The Billboard R&B Rookie of the Month honoree caught the attention of SZA, Justin Bieber and many others.",
-    "image": null
-  },
-  {
     "id": "uncut-https://www.uncut.co.uk/news/send-us-your-questions-for-paul-jones-157627/",
     "source": "uncut",
     "title": "Send us your questions for Paul Jones!",
@@ -72,12 +369,12 @@
     "image": null
   },
   {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/daddy-yankee-rosa-live-music-video-family-la-postal-1235677931/",
-    "source": "rolling-stone",
-    "title": "Daddy Yankee Pays Tribute to His Family in ‘Rosa Live’ Music Video",
-    "url": "https://www.rollingstone.com/music/music-news/daddy-yankee-rosa-live-music-video-family-la-postal-1235677931/",
-    "publishedAt": "2026-12-17T08:22:11.000Z",
-    "summary": "The musician's mother, father, and sister all make appearances in the Marlon Peña-directed clip",
+    "id": "nme-https://news.google.com/rss/articles/CBMibkFVX3lxTFBsVTdNMDNUZHZQUEctc1pJOENWT3FEY3pJLUpMV2g5WF94SXJwREJZMy1iNk84ak5WQmdicGZqMVphMEJubkdYV0hVRHdpUzk0WlVWajJzUTdiM0RIYjVUMXJ1aS10T09wdXAyeUpn?oc=5",
+    "source": "nme",
+    "title": "The 20 best films of 2026 - NME",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsVTdNMDNUZHZQUEctc1pJOENWT3FEY3pJLUpMV2g5WF94SXJwREJZMy1iNk84ak5WQmdicGZqMVphMEJubkdYV0hVRHdpUzk0WlVWajJzUTdiM0RIYjVUMXJ1aS10T09wdXAyeUpn?oc=5",
+    "publishedAt": "2026-12-17T08:30:56.000Z",
+    "summary": "The 20 best films of 2026 NME",
     "image": null
   },
   {
@@ -99,156 +396,12 @@
     "image": null
   },
   {
-    "id": "billboard-https://www.billboard.com/music/music-news/maroon-5s-animals-youtube-billion-views-club-1236408971/",
-    "source": "billboard",
-    "title": "Maroon 5’s ‘Animals’ Roars Into YouTube’s Billion Views Club",
-    "url": "https://www.billboard.com/music/music-news/maroon-5s-animals-youtube-billion-views-club-1236408971/",
-    "publishedAt": "2026-12-17T07:35:54.000Z",
-    "summary": "Samuel Bayer directed the bloody music video, which was inspired by \"American Psycho.\"",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/pro/ixaras-signs-global-deal-wise-music-australia/",
-    "source": "billboard",
-    "title": "Ixaras Signs Global Deal With Wise Music Australia",
-    "url": "https://www.billboard.com/pro/ixaras-signs-global-deal-wise-music-australia/",
-    "publishedAt": "2026-12-17T06:56:30.000Z",
-    "summary": "Wise Music will work closely with ixaras to support the development of her songwriting career and create new opportunities for her catalogue.",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/justin-trudeau-katy-perry-dating-1235677915/",
-    "source": "rolling-stone",
-    "title": "Justin Trudeau Opens Up About Katy Perry and Dating Later in Life: ‘It’s Liberating and Validating’",
-    "url": "https://www.rollingstone.com/music/music-news/justin-trudeau-katy-perry-dating-1235677915/",
-    "publishedAt": "2026-12-17T06:39:24.000Z",
-    "summary": "The former Canadian prime minister said he and the pop star texted for days before meeting at her Lifetimes Tour",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/music-news/the-temper-trap-blasts-australia-leader-tone-deaf-use-song-1236408847/",
-    "source": "billboard",
-    "title": "The Temper Trap Blasts Australia’s Prime Minister For ‘Tone Deaf’ Use of Song",
-    "url": "https://www.billboard.com/music/music-news/the-temper-trap-blasts-australia-leader-tone-deaf-use-song-1236408847/",
-    "publishedAt": "2026-12-17T06:11:19.000Z",
-    "summary": "TTT described the optics of the government's video as \"deeply disappointing,\" \"tone deaf,\" and alarming for the creative industries.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/rb-hip-hop/lil-wayne-bruno-mars-mirror-1b-views-youtube-1236408837/",
-    "source": "billboard",
-    "title": "Lil Wayne and Bruno Mars’ ‘Mirror’ Cracks 1B Views on YouTube",
-    "url": "https://www.billboard.com/music/rb-hip-hop/lil-wayne-bruno-mars-mirror-1b-views-youtube-1236408837/",
-    "publishedAt": "2026-12-17T04:53:13.000Z",
-    "summary": "The Antoine Fuqua-directed visual is Weezy’s third and Mars’ 11th video to pass one billion views on the streaming platform.",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/jennie-new-documentary-2026-festival-run-1235677708/",
-    "source": "rolling-stone",
-    "title": "Jennie’s New Documentary Takes Fans Behind the Scenes of Her 2026 Festival Run",
-    "url": "https://www.rollingstone.com/music/music-news/jennie-new-documentary-2026-festival-run-1235677708/",
-    "publishedAt": "2026-12-17T04:02:15.000Z",
-    "summary": "The 17-minute film, titled Summer of Jennie, chronicles the artist's summer performances across the globe",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/pro/prince-estate-lawsuit-sisters-ask-judge-remove-managers/",
-    "source": "billboard",
-    "title": "Prince’s Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was ‘Improperly Diverted’",
-    "url": "https://www.billboard.com/pro/prince-estate-lawsuit-sisters-ask-judge-remove-managers/",
-    "publishedAt": "2026-12-17T01:55:09.000Z",
-    "summary": "Two of Prince's half-siblings are trying to wrest control from L. Londell McMillan and Charles Spicer. McMillan tells Billboard the claims are \"meritless.\"",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/pro/music-sustainability-summit-2027-initial-program/",
-    "source": "billboard",
-    "title": "Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More",
-    "url": "https://www.billboard.com/pro/music-sustainability-summit-2027-initial-program/",
-    "publishedAt": "2026-12-17T01:11:59.000Z",
-    "summary": "The event returns to Los Angeles on April 13.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
-    "source": "billboard",
-    "title": "Billboard’s Music Industry Events Calendar",
-    "url": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
-    "publishedAt": "2026-12-17T00:41:00.000Z",
-    "summary": "A complete rundown of the most important events across the music business.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/photos/hrtz-wav-k-pop-up-and-comer-december-photos-1236406071/",
-    "source": "billboard",
-    "title": "hrtz.wav Is Billboard’s K-Pop Up & Comer of the Month for December: Exclusive Photos",
-    "url": "https://www.billboard.com/photos/hrtz-wav-k-pop-up-and-comer-december-photos-1236406071/",
-    "publishedAt": "2026-12-17T00:00:55.000Z",
-    "summary": "Billboard Korea caught up with hrtz.wav to hear about the most memorable moments of their debut year & the musical waves they plan to make heading into 2027.",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/50-cent-floyd-mayweather-jr-passport-irs-trolling-lawsuit-1235677573/",
-    "source": "rolling-stone",
-    "title": "50 Cent Sued by Floyd Mayweather Jr. for ‘Maliciously’ Posting Boxer’s Passport on Instagram",
-    "url": "https://www.rollingstone.com/music/music-news/50-cent-floyd-mayweather-jr-passport-irs-trolling-lawsuit-1235677573/",
-    "publishedAt": "2026-12-16T23:38:33.000Z",
-    "summary": "The rapper allegedly shared the unredacted passport and a private letter from the IRS on his account with 38.7 million followers last week",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/music-news/ultra-2027-phase-two-lineup-pretty-lights-2manydjs-romy-1236408610/",
-    "source": "billboard",
-    "title": "Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup",
-    "url": "https://www.billboard.com/music/music-news/ultra-2027-phase-two-lineup-pretty-lights-2manydjs-romy-1236408610/",
-    "publishedAt": "2026-12-16T23:34:13.000Z",
-    "summary": "The March fest will mark Romy's first time playing Ultra, with 2manyDJs appearing for the first time since 2012.",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/cecil-holmes-casablanca-records-dead-obituary-1235677614/",
-    "source": "rolling-stone",
-    "title": "Cecil Holmes, Co-Founder of Casablanca Records, Dead at 89",
-    "url": "https://www.rollingstone.com/music/music-news/cecil-holmes-casablanca-records-dead-obituary-1235677614/",
-    "publishedAt": "2026-12-16T23:01:24.000Z",
-    "summary": "The label helped define the glitzy, maximalist sound of the Seventies with artists like Kiss, Cher, and Donna Summer",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-live-reviews/brandi-carlile-burn-the-setlist-tour-recap-1235677612/",
-    "source": "rolling-stone",
-    "title": "Brandi Carlile Asks Fans to Trade Phones for Spontaneity at ‘Burn the Setlist’ Tour",
-    "url": "https://www.rollingstone.com/music/music-live-reviews/brandi-carlile-burn-the-setlist-tour-recap-1235677612/",
-    "publishedAt": "2026-12-16T22:55:47.000Z",
-    "summary": "The all-request concert featured covers, deep cuts, and a lot of trust between performer and fan",
-    "image": null
-  },
-  {
     "id": "loudwire-https://loudwire.com/sebastian-bach-rolling-stone-cover/",
     "source": "loudwire",
     "title": "Why Sebastian Bach Felt 'Wrong' About '90s Magazine Cover",
     "url": "https://loudwire.com/sebastian-bach-rolling-stone-cover/",
     "publishedAt": "2026-12-16T22:52:19.000Z",
     "summary": "Sebastian Bach explains how the rest of Skid Row and his father felt about his 1991 \"Rolling Stone\" cover. Continue reading…",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/bts-arirang-concert-video-new-jersey-1235677467/",
-    "source": "rolling-stone",
-    "title": "BTS Bring the ‘Fya’ to MetLife Stadium in New Concert-Video Teaser",
-    "url": "https://www.rollingstone.com/music/music-news/bts-arirang-concert-video-new-jersey-1235677467/",
-    "publishedAt": "2026-12-16T21:53:50.000Z",
-    "summary": "The band is prepping a new release documenting their two-night stand outside of New York City earlier this year",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-features/standing-on-the-corner-gio-escobar-interview-1235676902/",
-    "source": "rolling-stone",
-    "title": "Is Standing on the Corner the Best Band in New York?",
-    "url": "https://www.rollingstone.com/music/music-features/standing-on-the-corner-gio-escobar-interview-1235676902/",
-    "publishedAt": "2026-12-16T20:22:59.000Z",
-    "summary": "Gio Escobar thinks so. Ahead of a five-night run at Cherry Lane Theatre, the bandleader talks bootlegging his own music and the politics of rock n roll’s big comeback.",
     "image": null
   },
   {
@@ -267,24 +420,6 @@
     "url": "https://louderthanwar.com/radiators-from-space-at-50-support-the-pistols/",
     "publishedAt": "2026-12-16T19:50:36.000Z",
     "summary": "Radiators From Space Irelands first punk band Radiators From Space formed in 1976, so when Sex Pistols (with Frank Carter) were booked to play Dublin on 7 December 2026 the offer of a support slot was one they couldn’t refuse. Fifty years on and there are not many ‘original line-ups’ left amongst the Class […] The post Radiators From Space at 50 support the Pistols appeared first on Louder Than War.",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-country/sheryl-crow-jason-isbell-governor-commute-death-sentences-1235677175/",
-    "source": "rolling-stone",
-    "title": "Nashville Artists Urge Governor to Commute Death Sentences After Botched Execution Attempts",
-    "url": "https://www.rollingstone.com/music/music-country/sheryl-crow-jason-isbell-governor-commute-death-sentences-1235677175/",
-    "publishedAt": "2026-12-16T18:42:26.000Z",
-    "summary": "Sheryl Crow, Allison Russell, Brittany Howard, Jason Isbell, Margo Price, and more are among the signees calling for Tony Carruthers’ and Christa Pike’s sentences to be commuted to life in prison",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/joan-baez-fighting-trump-activism-lessons-1235677218/",
-    "source": "rolling-stone",
-    "title": "Joan Baez Says Trump Administration Is ‘Way More Ferocious’ Than Anything She’s Seen Before",
-    "url": "https://www.rollingstone.com/music/music-news/joan-baez-fighting-trump-activism-lessons-1235677218/",
-    "publishedAt": "2026-12-16T18:29:11.000Z",
-    "summary": "The folk singer and activist reflected on how things have changed since the Sixties and Seventies, and the importance of saving “some fishes” while trying to “turn the tide”",
     "image": null
   },
   {
@@ -387,15 +522,6 @@
     "image": null
   },
   {
-    "id": "nme-https://news.google.com/rss/articles/CBMifkFVX3lxTFBlelhJanhITHplVmtIYzhsQTF2cDhsc3FFNGdRVFJfd2xiZHpxNUdPSjFGUHc4WTBibENLVHZSUVFkN3owVGp3a1l4Z1ZBOEhPUTNuS1E0QVFkOGxXbXFpMGN3aHhjc1RybHVYLTc2c19nMG4yRnd6UnJsS000dw?oc=5",
-    "source": "nme",
-    "title": "‘Avengers: Doomsday’ review: silly, overstuffed and often baffling - NME",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlelhJanhITHplVmtIYzhsQTF2cDhsc3FFNGdRVFJfd2xiZHpxNUdPSjFGUHc4WTBibENLVHZSUVFkN3owVGp3a1l4Z1ZBOEhPUTNuS1E0QVFkOGxXbXFpMGN3aHhjc1RybHVYLTc2c19nMG4yRnd6UnJsS000dw?oc=5",
-    "publishedAt": "2026-12-16T12:00:22.000Z",
-    "summary": "‘Avengers: Doomsday’ review: silly, overstuffed and often baffling NME",
-    "image": null
-  },
-  {
     "id": "kerrang-https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkJGcjdCM2NlaXJJbnVUcGg0ZktURHliM0VZSVB6SXRRaDRyTU96ZUUwWk5ERkdRTHNnN0swb2YxMjBrYkZlcHhvVDZoQTNNUXF2XzYwNXhlMXJFdExhb1Z0dHVaV0l5WnpIdGZ1ZC1tNVgzM3M2WFBvX3lFeEF4eE1zSmZ4UzFZMncyNTVrYUlYTXhoRW9HM1M0cUpJaFdKWGxCNHJxLVlwb0ltS3JITXlHN3FnS28?oc=5",
     "source": "kerrang",
     "title": "“It’s amazing to know that you’re touching people’s lives”: Rou… - Kerrang!",
@@ -423,33 +549,6 @@
     "image": null
   },
   {
-    "id": "nme-https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFhWRi1Iakxwc3hoTDVib1VpT21oVVBmMy0tV0NQdm1BWkRHcmxqbjdrZVpTdjl2T3hwX2VqVzZVemFzTDcxOXh4aThGNGxzbHRKRXM5Mklwc19hVVZCZURXZVRsNVlmNmpHMGNyNFZQX2xhZzFwdDdIMkYxQzB2ZHYyRC1jQjltN1R5QVB3?oc=5",
-    "source": "nme",
-    "title": "J-pop group STARGLOW are stepping into the light - NME",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFhWRi1Iakxwc3hoTDVib1VpT21oVVBmMy0tV0NQdm1BWkRHcmxqbjdrZVpTdjl2T3hwX2VqVzZVemFzTDcxOXh4aThGNGxzbHRKRXM5Mklwc19hVVZCZURXZVRsNVlmNmpHMGNyNFZQX2xhZzFwdDdIMkYxQzB2ZHYyRC1jQjltN1R5QVB3?oc=5",
-    "publishedAt": "2026-12-16T09:14:05.000Z",
-    "summary": "J-pop group STARGLOW are stepping into the light NME",
-    "image": null
-  },
-  {
-    "id": "nme-https://news.google.com/rss/articles/CBMiakFVX3lxTFBGck15ZzVvaUJ0bEEweTRkd0RBMmowbTdHXzc1QmpxS25VS0xwVnpCVHlIR3VUTzJvRW1wWlU5VGV3cFdqM0syeEhUcjJjVWpjOU9SN2lqSEFuZ3RHNFBYX1RPSWdQUWwzNVE?oc=5",
-    "source": "nme",
-    "title": "The 20 best TV shows of 2026 - NME",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGck15ZzVvaUJ0bEEweTRkd0RBMmowbTdHXzc1QmpxS25VS0xwVnpCVHlIR3VUTzJvRW1wWlU5VGV3cFdqM0syeEhUcjJjVWpjOU9SN2lqSEFuZ3RHNFBYX1RPSWdQUWwzNVE?oc=5",
-    "publishedAt": "2026-12-16T08:30:06.000Z",
-    "summary": "The 20 best TV shows of 2026 NME",
-    "image": null
-  },
-  {
-    "id": "nme-https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXFfSzZKYS1nR0d2LWFrY3ZUdW5iajZMMnY1QXRpWVVIZzlxUWRzTG1mbVhTQ01jbUVNN1c4UTJ1ZEJVS0NndVpUUFh1dXFHbGVQLWE0T1RDWWZRTmgzNG11N0xOZnNBQ1Y0LWo1MllaRmZBZ2M0RUp1b0hBazhGeXNkWmNCOXJfcER3VzQ5NVJSVlZOakxUWEUxM2p0QXFCRVlZQzJsVjF4ODZ0?oc=5",
-    "source": "nme",
-    "title": "How festival and tour leaks are splitting opinion: good for fans or unfair to artists and promoters? - NME",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXFfSzZKYS1nR0d2LWFrY3ZUdW5iajZMMnY1QXRpWVVIZzlxUWRzTG1mbVhTQ01jbUVNN1c4UTJ1ZEJVS0NndVpUUFh1dXFHbGVQLWE0T1RDWWZRTmgzNG11N0xOZnNBQ1Y0LWo1MllaRmZBZ2M0RUp1b0hBazhGeXNkWmNCOXJfcER3VzQ5NVJSVlZOakxUWEUxM2p0QXFCRVlZQzJsVjF4ODZ0?oc=5",
-    "publishedAt": "2026-12-16T08:04:03.000Z",
-    "summary": "How festival and tour leaks are splitting opinion: good for fans or unfair to artists and promoters? NME",
-    "image": null
-  },
-  {
     "id": "uncut-https://www.uncut.co.uk/features/15-rolling-stones-records-every-collector-should-know-about-157558/",
     "source": "uncut",
     "title": "15 Rolling Stones records every collector should know about",
@@ -468,39 +567,12 @@
     "image": null
   },
   {
-    "id": "loudwire-https://loudwire.com/henry-rollins-bootleg-music-merch/",
-    "source": "loudwire",
-    "title": "Why Henry Rollins Is Okay With Bootleg Music But Not Merch",
-    "url": "https://loudwire.com/henry-rollins-bootleg-music-merch/",
-    "publishedAt": "2026-12-15T22:08:40.000Z",
-    "summary": "Henry Rollins explains why he doesn't mind some bootlegs, but thinks some people need to \"get a job.\" Continue reading…",
-    "image": null
-  },
-  {
     "id": "pitchfork-https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
     "source": "pitchfork",
     "title": "Charli XCX Shortlisted for 2027 Oscars",
     "url": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
     "publishedAt": "2026-12-15T21:12:08.000Z",
     "summary": "She’ll vie with the Decemberists, Damon Albarn, and, predictably, Taylor Swift for a Best Original Song nod",
-    "image": null
-  },
-  {
-    "id": "loudwire-https://loudwire.com/axl-rose-reacts-fan-photo-australia/",
-    "source": "loudwire",
-    "title": "Axl Rose Reacts After Fan Apparently Crosses Line During Photo Op",
-    "url": "https://loudwire.com/axl-rose-reacts-fan-photo-australia/",
-    "publishedAt": "2026-12-15T18:54:04.000Z",
-    "summary": "Axl Rose had a seemingly justified, abrupt reaction after a fan apparently crossed a line during a photo opportunity with the singer in Australia. Continue reading…",
-    "image": null
-  },
-  {
-    "id": "nme-https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDRoQUtfNkZEejBPeGU0WjFxOXRGZWNhbFZqOHpLRkltZXdLeHJpeEMyOHJOeks4Y1FWQ0ZCWm5YeGw4T2JyRmJnY25GZDZCRHFuMFRXMGtDQTFNSHBsTFdzWHhZYTJyeS01TkN5SktweUU2YWM0eV9UOWg3UkF4WnV4SlFpWlVfcmtXNkFjQWgxNFpMN08wNFI4UGplRFlUVGdqY0tpV29MZw?oc=5",
-    "source": "nme",
-    "title": "John Leguizamo denies throwing real puppies off a cliff in ‘The Odyssey’ - NME",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDRoQUtfNkZEejBPeGU0WjFxOXRGZWNhbFZqOHpLRkltZXdLeHJpeEMyOHJOeks4Y1FWQ0ZCWm5YeGw4T2JyRmJnY25GZDZCRHFuMFRXMGtDQTFNSHBsTFdzWHhZYTJyeS01TkN5SktweUU2YWM0eV9UOWg3UkF4WnV4SlFpWlVfcmtXNkFjQWgxNFpMN08wNFI4UGplRFlUVGdqY0tpV29MZw?oc=5",
-    "publishedAt": "2026-12-15T18:48:32.000Z",
-    "summary": "John Leguizamo denies throwing real puppies off a cliff in ‘The Odyssey’ NME",
     "image": null
   },
   {
@@ -513,30 +585,12 @@
     "image": null
   },
   {
-    "id": "loudwire-https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
-    "source": "loudwire",
-    "title": "Judas Priest Book U.S. Tour + Promise New Album",
-    "url": "https://loudwire.com/judas-priest-2027-tour-new-album-in-this-moment/",
-    "publishedAt": "2026-12-15T17:29:57.000Z",
-    "summary": "New U.S. dates, a new record on the way, and a legendary band back on the road. Here's where Judas Priest is headed in 2027. Continue reading…",
-    "image": null
-  },
-  {
     "id": "pitchfork-https://pitchfork.com/story/modest-mouses-isaac-brock-announces-solo-tour-with-kevin-morby/",
     "source": "pitchfork",
     "title": "Modest Mouse’s Isaac Brock Announces Solo Tour With Kevin Morby",
     "url": "https://pitchfork.com/story/modest-mouses-isaac-brock-announces-solo-tour-with-kevin-morby/",
     "publishedAt": "2026-12-15T17:02:51.000Z",
     "summary": "Mr. Brock will hit theaters across the U.S. in March",
-    "image": null
-  },
-  {
-    "id": "loudwire-https://loudwire.com/slipknot-mystery-member-named-by-fans/",
-    "source": "loudwire",
-    "title": "Slipknot Are Now Using Fan-Made Nickname for Mystery Member",
-    "url": "https://loudwire.com/slipknot-mystery-member-named-by-fans/",
-    "publishedAt": "2026-12-15T16:44:15.000Z",
-    "summary": "Slipknot are now officially using a fan-made nickname on merch for the mystery member that replaced Craig Jones in 2023. Continue reading…",
     "image": null
   },
   {
@@ -549,48 +603,12 @@
     "image": null
   },
   {
-    "id": "pitchfork-https://pitchfork.com/story/sophia-stel-covers-justin-biebers-mistletoe/",
-    "source": "pitchfork",
-    "title": "Sophia Stel Covers Justin Bieber’s “Mistletoe”",
-    "url": "https://pitchfork.com/story/sophia-stel-covers-justin-biebers-mistletoe/",
-    "publishedAt": "2026-12-15T14:48:12.000Z",
-    "summary": "Biebs’ reggae-infused Christmas classic gets a crying-in-the-club revamp from the electro-pop artist",
-    "image": null
-  },
-  {
-    "id": "loudwire-https://loudwire.com/most-played-songs-active-rock-radio-2026/",
-    "source": "loudwire",
-    "title": "The 25 Most Played Songs on Rock Radio in 2026",
-    "url": "https://loudwire.com/most-played-songs-active-rock-radio-2026/",
-    "publishedAt": "2026-12-15T14:42:11.000Z",
-    "summary": "Who were the most frequently hitting of the hard hitting bands at active rock radio in 2026? Take a look at the 25 most played songs. Continue reading…",
-    "image": null
-  },
-  {
-    "id": "pitchfork-https://pitchfork.com/story/faye-wong-surprise-releases-first-record-in-23-years/",
-    "source": "pitchfork",
-    "title": "Faye Wong Surprise Releases First Record in 23 Years",
-    "url": "https://pitchfork.com/story/faye-wong-surprise-releases-first-record-in-23-years/",
-    "publishedAt": "2026-12-15T14:30:27.000Z",
-    "summary": "The Cantopop singer and Chungking Express star is back with a new EP",
-    "image": null
-  },
-  {
     "id": "louder-than-war-https://louderthanwar.com/louder-than-war-photographers-favourite-photos-of-2026/",
     "source": "louder-than-war",
     "title": "LOUDER THAN WAR PHOTOGRAPHERS FAVOURITE PHOTOS OF 2026",
     "url": "https://louderthanwar.com/louder-than-war-photographers-favourite-photos-of-2026/",
     "publishedAt": "2026-12-15T13:41:14.000Z",
     "summary": "Louder Than War presents another year of live show favourite photographs, chosen by eleven of our team of talented photographers. It’s been a bumper year for live music, and our photographers captured many shows from the photo pit and front of house (FOH) at venues and festivals across the country. They have chosen their personal […] The post LOUDER THAN WAR PHOTOGRAPHERS FAVOURITE PHOTOS OF 2026 appeared first on Louder Than War.",
-    "image": null
-  },
-  {
-    "id": "loudwire-https://loudwire.com/better-the-pretty-reckless-album-death-by-rock-and-roll-vs-dear-god/",
-    "source": "loudwire",
-    "title": "Better The Pretty Reckless Album - 'Death By...' vs. 'Dear God'",
-    "url": "https://loudwire.com/better-the-pretty-reckless-album-death-by-rock-and-roll-vs-dear-god/",
-    "publishedAt": "2026-12-14T21:56:44.000Z",
-    "summary": "Here's your chance to let us know which of The Pretty Reckless' albums you prefer - either 'Death by Rock and Roll' or 'Dear God.' Continue reading…",
     "image": null
   },
   {
@@ -690,24 +708,6 @@
     "url": "https://louderthanwar.com/silverwingkiller-desperate-struggle-review-interview/",
     "publishedAt": "2026-12-11T14:58:45.000Z",
     "summary": "SILVERWINGKILLER: DESPERATE STRUGGLE (1000% TRIAD FUNDED) Out Now DL | LP Arriving a year after their debut, on DESPERATE STRUGGLE, the new EP from Manchester’s SILVERWINGKILLER, the beat-bludgeoning industrial-punk duo establish themselves as an entity connected to the city’s acclaimed underground renaissance, yet also diverge from it by expressing their own take on metropolitan dystopia. […] The post SILVERWINGKILLER: DESPERATE STRUGGLE – Review & Interview appeared first on Louder Than War.",
-    "image": null
-  },
-  {
-    "id": "kerrang-https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGtibklWT1pwQXkxYkFUWlA3NUtIVHNoS1VBbm0tMlo3SG1lTHVOWE1sN3FkbFBhVFp3WXpkR3RKSGZjR2l4TEFZRkVWckY2TXEtM2wtNGI0cHI4Y1MtTVd0S0s1ZGFGMFhOb2RBVGh6Sl9WSlE0LW40anIxblZMTEZGRVB0NHR6dGtESmFB?oc=5",
-    "source": "kerrang",
-    "title": "Calva Louise expand their lore in new short film, The Wanderer - Kerrang!",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGtibklWT1pwQXkxYkFUWlA3NUtIVHNoS1VBbm0tMlo3SG1lTHVOWE1sN3FkbFBhVFp3WXpkR3RKSGZjR2l4TEFZRkVWckY2TXEtM2wtNGI0cHI4Y1MtTVd0S0s1ZGFGMFhOb2RBVGh6Sl9WSlE0LW40anIxblZMTEZGRVB0NHR6dGtESmFB?oc=5",
-    "publishedAt": "2026-12-11T13:58:00.000Z",
-    "summary": "Calva Louise expand their lore in new short film, The Wanderer Kerrang!",
-    "image": null
-  },
-  {
-    "id": "kerrang-https://news.google.com/rss/articles/CBMilAFBVV95cUxNd0xDcFI3aXFBd2RGTVVOXzVhVjQyWmMxMzdqZFFDQnQxNEszS3BSeTVnakk1NkY3elVZMUlMcHBnZmZBUVdmZDAtSDVZMWs2R3cyc3R5SDJQQnJfNm1oZThTRE9NZmIwRVlhUkRzaFZUYkpfSzhSc2wxSlJNWWVMNkhyWDlxTWFwRC1lOVhuZnl4UnlB?oc=5",
-    "source": "kerrang",
-    "title": "Cannibal Corpse announce 2027 UK and Europe tour - Kerrang!",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd0xDcFI3aXFBd2RGTVVOXzVhVjQyWmMxMzdqZFFDQnQxNEszS3BSeTVnakk1NkY3elVZMUlMcHBnZmZBUVdmZDAtSDVZMWs2R3cyc3R5SDJQQnJfNm1oZThTRE9NZmIwRVlhUkRzaFZUYkpfSzhSc2wxSlJNWWVMNkhyWDlxTWFwRC1lOVhuZnl4UnlB?oc=5",
-    "publishedAt": "2026-12-11T13:02:59.000Z",
-    "summary": "Cannibal Corpse announce 2027 UK and Europe tour Kerrang!",
     "image": null
   },
   {
