@@ -1,5 +1,32 @@
 [
   {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/journey-neal-schon-jonathan-end-feud-1235685022/",
+    "source": "rolling-stone",
+    "title": "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
+    "url": "https://www.rollingstone.com/music/music-news/journey-neal-schon-jonathan-end-feud-1235685022/",
+    "publishedAt": "2026-12-30T04:20:30.000Z",
+    "summary": "“They got us together to talk, and they say, ‘Look at all these fans. Are you guys gonna end up going out hating each other?’\" said Cain",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/culture/product-recommendations/jennifer-lopez-gifted-nsfw-socks-christmas-shop-them-online-1236414477/",
+    "source": "billboard",
+    "title": "J.Lo’s NSFW Christmas Gift Is Not for the Easily Offended: Here’s Where to Buy the Naughty Socks Online",
+    "url": "https://www.billboard.com/culture/product-recommendations/jennifer-lopez-gifted-nsfw-socks-christmas-shop-them-online-1236414477/",
+    "publishedAt": "2026-12-30T01:50:14.000Z",
+    "summary": "The \"Let's Get Loud\" singer gave fans a glimpse of her Christmas celebrations on TikTok, sharing festive dinner moments and gifts, including one particularly cheeky pair of socks.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/lists/jennie-travis-scott-best-artist-sneaker-collaborations-2026/",
+    "source": "billboard",
+    "title": "The Hottest Sneakers Designed by Musicians of 2026: Staff Picks",
+    "url": "https://www.billboard.com/lists/jennie-travis-scott-best-artist-sneaker-collaborations-2026/",
+    "publishedAt": "2026-12-30T00:30:00.000Z",
+    "summary": "Our top 10 picks for the best pairs of the year.",
+    "image": null
+  },
+  {
     "id": "billboard-https://www.billboard.com/music/awards/kennedy-center-honors-2026-viewership-1236414742/",
     "source": "billboard",
     "title": "2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition",
@@ -135,15 +162,6 @@
     "image": null
   },
   {
-    "id": "billboard-https://www.billboard.com/music/pop/suki-ewers-death-founding-member-mazzy-star-dies-obituary-1236414396/",
-    "source": "billboard",
-    "title": "Suki Ewers, Founding Member of ‘Fade Into You’ Band Mazzy Star, Dies at 66",
-    "url": "https://www.billboard.com/music/pop/suki-ewers-death-founding-member-mazzy-star-dies-obituary-1236414396/",
-    "publishedAt": "2026-12-29T17:22:42.000Z",
-    "summary": "The group said the multi-instrumentalist died on Sunday (Dec. 27).",
-    "image": null
-  },
-  {
     "id": "rolling-stone-https://www.rollingstone.com/music/music-news/slayyyter-crank-breakdown-interview-1235684492/",
     "source": "rolling-stone",
     "title": "Slayyyter Likens Her Viral Hit ‘Crank’ to the ‘Sounds of Hell’ in New ‘The Breakdown’ Video",
@@ -153,21 +171,21 @@
     "image": null
   },
   {
-    "id": "billboard-https://www.billboard.com/pro/ye-final-judgment-hurricane-copyright-infringement-trial/",
-    "source": "billboard",
-    "title": "Ye Hit With $439,000 Final Judgment After ‘Hurricane’ Copyright Infringement Trial",
-    "url": "https://www.billboard.com/pro/ye-final-judgment-hurricane-copyright-infringement-trial/",
-    "publishedAt": "2026-12-29T16:48:25.000Z",
-    "summary": "A judge formalized the jury verdict that held Ye liable for using an uncleared sample on an early demo version of the Grammy-winning 2021 track.",
-    "image": null
-  },
-  {
     "id": "nme-https://news.google.com/rss/articles/CBMitAFBVV95cUxPZTdKUGZqRDg2UGdnTlZiTF81T0ZSdG9GTzRqYmJzTmdvLXprd0FZS05fbTJ6LUlYZmpZR01TRExUTU5QQWVvcUd0YmdURmg3V0p6a2tzQ2FVaHJsdHpmaG14NGxabVljX1RNenRNQk1yQzgyM2x6RDJaQUNwcWdzMUFyakZKcjdYNGJpa01xaE1IVnNCckw0dWx2bnUxYTBrTHhJQzBEdWJMMnZhYlNtanduWE8?oc=5",
     "source": "nme",
     "title": "The Darkness’ Justin Hawkins compares upcoming solo album to Teenage Fanclub: “It’s an art project” - NME",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZTdKUGZqRDg2UGdnTlZiTF81T0ZSdG9GTzRqYmJzTmdvLXprd0FZS05fbTJ6LUlYZmpZR01TRExUTU5QQWVvcUd0YmdURmg3V0p6a2tzQ2FVaHJsdHpmaG14NGxabVljX1RNenRNQk1yQzgyM2x6RDJaQUNwcWdzMUFyakZKcjdYNGJpa01xaE1IVnNCckw0dWx2bnUxYTBrTHhJQzBEdWJMMnZhYlNtanduWE8?oc=5",
     "publishedAt": "2026-12-29T16:06:16.000Z",
     "summary": "The Darkness’ Justin Hawkins compares upcoming solo album to Teenage Fanclub: “It’s an art project” NME",
+    "image": null
+  },
+  {
+    "id": "nme-https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnFILS1DNnFPUEZqMVJEaVZhOVYtNG1DT2hOLURlTTNqVlc2MHQySnN3ZW91WGFaeE9CSEJfOVh4T2dTaG9BcHBEY0ZZSmFzUTljX1JDbzYzZzVJcldwZkEyVWhoZ0UyLU1TV3B5WXNOb1U1ZFNaYnBpa0dpOUNxY1VQZkY4WVBVbk9kMjRQOWZOUXh3amtzWUVMN0dPaDBOdWZZa285b0dGT0FOekxReWlMdkljUQ?oc=5",
+    "source": "nme",
+    "title": "‘Harry Potter’ becomes biggest series premiere in HBO history with 46.8million viewers in three days - NME",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnFILS1DNnFPUEZqMVJEaVZhOVYtNG1DT2hOLURlTTNqVlc2MHQySnN3ZW91WGFaeE9CSEJfOVh4T2dTaG9BcHBEY0ZZSmFzUTljX1JDbzYzZzVJcldwZkEyVWhoZ0UyLU1TV3B5WXNOb1U1ZFNaYnBpa0dpOUNxY1VQZkY4WVBVbk9kMjRQOWZOUXh3amtzWUVMN0dPaDBOdWZZa285b0dGT0FOekxReWlMdkljUQ?oc=5",
+    "publishedAt": "2026-12-29T15:19:33.000Z",
+    "summary": "‘Harry Potter’ becomes biggest series premiere in HBO history with 46.8million viewers in three days NME",
     "image": null
   },
   {
@@ -261,6 +279,15 @@
     "image": null
   },
   {
+    "id": "nme-https://news.google.com/rss/articles/CBMisgFBVV95cUxNakpUUmo1NUFLTWdvcnlxM3pJQ2hVWThuS0c5M1BHeUVNaWlnMkd2SWFpYUpXN3V0a08xd3ZwcTQ2amlJck1BdDBRLTl4V3paR1VWclZCcUVIbGFNekVIX3d5X0t0RUQ4bWhHWmlCYi1LcU85QW5hWV9Qb0NaSk5MX1BrWHVxRUxaeVF4NjF6clhPeWszb19TUU1yWVJPdTNiUHpGUHkzY2MwaEtMWXh5UEdn?oc=5",
+    "source": "nme",
+    "title": "Roger Waters, Tom Morello, Garbage’s Shirley Manson and more speak out over US strikes on Cuba - NME",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakpUUmo1NUFLTWdvcnlxM3pJQ2hVWThuS0c5M1BHeUVNaWlnMkd2SWFpYUpXN3V0a08xd3ZwcTQ2amlJck1BdDBRLTl4V3paR1VWclZCcUVIbGFNekVIX3d5X0t0RUQ4bWhHWmlCYi1LcU85QW5hWV9Qb0NaSk5MX1BrWHVxRUxaeVF4NjF6clhPeWszb19TUU1yWVJPdTNiUHpGUHkzY2MwaEtMWXh5UEdn?oc=5",
+    "publishedAt": "2026-12-29T10:30:26.000Z",
+    "summary": "Roger Waters, Tom Morello, Garbage’s Shirley Manson and more speak out over US strikes on Cuba NME",
+    "image": null
+  },
+  {
     "id": "nme-https://news.google.com/rss/articles/CBMirwFBVV95cUxON1o5Rmd3TUlfLXRSVFFyQWR0b0dhbXRyR3NNUW5DaVl4NVpTbjZjSGQtTi03eGM5YkIyLWc1ZVpwQlZBTHFGbXczMWExa3RLb0d5QWxvbDRsblZmYkZBZTVmQ3p2VXN4cC1BbWxmVGVqU180WkF4b1NQVGVQUnV5XzVvWVlrOUwzd25ockdicE1Bem9CT0wxQ0pha0lKblB4UnMzWnYtZ2lEakt3M29j?oc=5",
     "source": "nme",
     "title": "Ethel Cain hits back after alleged Lana Del Rey diss track leaks online - NME",
@@ -294,15 +321,6 @@
     "url": "https://www.uncut.co.uk/features/their-tours-sell-out-in-minutes-so-why-have-these-bands-stopped-making-new-music-157859/",
     "publishedAt": "2026-12-29T08:00:00.000Z",
     "summary": "The reasons behind the studio shyness of Guns N' Roses, Eagles, Sisters Of Mercy, Queen and other hard-touring bands",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/david-bowie-son-shares-interview-least-masking-1235684569/",
-    "source": "rolling-stone",
-    "title": "David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’",
-    "url": "https://www.rollingstone.com/music/music-news/david-bowie-son-shares-interview-least-masking-1235684569/",
-    "publishedAt": "2026-12-29T04:26:04.000Z",
-    "summary": "Duncan Jones posted a 2002 video of Bowie having a lively discussion about the Yorkshire accent, parenthood, and more",
     "image": null
   },
   {
@@ -366,24 +384,6 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbklFQnEtM1hlQzg0MldWMjE2MmRkdnh3bElfQzNBbGFXTGtfOG9uZ0prcFdDazZzdE53RmloTHctTUJld1REbEdIWXdZVXZZcnlXT2dGVnB4S1FtY0x3NC1GNGd3andhdDFUbkxwYllCU1pPQzNMOHFFV3Fwc3ZaTXdKQmRHUXlLZnBQRy04VVhuS0xDQkh1bHFYOWpCeEo1cjFPTzUyOFU?oc=5",
     "publishedAt": "2026-12-28T14:20:44.000Z",
     "summary": "Watch Brandon Flowers preview unreleased song ‘More Than That To Me’ NME",
-    "image": null
-  },
-  {
-    "id": "nme-https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdlNGcnB0aDJfWVUwa0ZOa09TN3hkNExna2V2bm1fRDJUX29LejdEMEdFSlREWDlNOXJENHpFVWRmT3lQSzhBU2EzVUc0bDZ6aUZBMWVMZjlza2h6WDZWQjNMd1dwZTdSZTIwam5NQzd1VVM0R09XYzNDcVpwZ1hUb0kycUhnWFdibEhHR3pPYjlBRUtKMmZDZ1VuNDFHYk1rLUowSzNIcFVEOVBUWUtqcUFaeGw5Q3NCT3dR?oc=5",
-    "source": "nme",
-    "title": "The Killers’ Dave Keuning to undergo heart surgery after surviving life-threatening stroke - NME",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdlNGcnB0aDJfWVUwa0ZOa09TN3hkNExna2V2bm1fRDJUX29LejdEMEdFSlREWDlNOXJENHpFVWRmT3lQSzhBU2EzVUc0bDZ6aUZBMWVMZjlza2h6WDZWQjNMd1dwZTdSZTIwam5NQzd1VVM0R09XYzNDcVpwZ1hUb0kycUhnWFdibEhHR3pPYjlBRUtKMmZDZ1VuNDFHYk1rLUowSzNIcFVEOVBUWUtqcUFaeGw5Q3NCT3dR?oc=5",
-    "publishedAt": "2026-12-28T14:14:42.000Z",
-    "summary": "The Killers’ Dave Keuning to undergo heart surgery after surviving life-threatening stroke NME",
-    "image": null
-  },
-  {
-    "id": "nme-https://news.google.com/rss/articles/CBMikAFBVV95cUxNazAxZ1JRSmhkSk1LejNNNkxtM0Y3QjZnTGc4eGljWmFRYTJQaTFsdTFJX2ctdnZ4S0RGQmhhUFhhQ2tMS0hDVUk0OWZHMHd4Q0N5QWRjb0lHMzZBQTNVXzVfY0l2Z3FoMURLWG1fM0FaSXhaNkk1MTljcGE3a0VNRjNYekpKX1Q0cUtYLWhGRTA?oc=5",
-    "source": "nme",
-    "title": "BLACKPINK’s Jisoo announces debut solo album ‘Blur’ - NME",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazAxZ1JRSmhkSk1LejNNNkxtM0Y3QjZnTGc4eGljWmFRYTJQaTFsdTFJX2ctdnZ4S0RGQmhhUFhhQ2tMS0hDVUk0OWZHMHd4Q0N5QWRjb0lHMzZBQTNVXzVfY0l2Z3FoMURLWG1fM0FaSXhaNkk1MTljcGE3a0VNRjNYekpKX1Q0cUtYLWhGRTA?oc=5",
-    "publishedAt": "2026-12-28T13:44:35.000Z",
-    "summary": "BLACKPINK’s Jisoo announces debut solo album ‘Blur’ NME",
     "image": null
   },
   {
