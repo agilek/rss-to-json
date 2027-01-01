@@ -1,5 +1,77 @@
 [
   {
+    "id": "billboard-https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/",
+    "source": "billboard",
+    "title": "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73",
+    "url": "https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/",
+    "publishedAt": "2027-01-01T04:53:52.000Z",
+    "summary": "\"There are no words to express the depth of our loss,\" Los Lobos wrote in a statement on New Year's Eve.",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/taylor-swift-surprise-message-new-years-rockin-eve-1235685995/",
+    "source": "rolling-stone",
+    "title": "Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
+    "url": "https://www.rollingstone.com/music/music-news/taylor-swift-surprise-message-new-years-rockin-eve-1235685995/",
+    "publishedAt": "2027-01-01T04:37:08.000Z",
+    "summary": "The musician made a brief appearance during the telecast to help ring in the New Year",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/",
+    "source": "billboard",
+    "title": "Lainey Wilson Announces New Album ‘Golden West’ & Single ‘Ride All Night’ Ahead of New Year’s Eve Performance",
+    "url": "https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/",
+    "publishedAt": "2027-01-01T02:11:01.000Z",
+    "summary": "\"Ride All Night\" is out now.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/culture/product-recommendations/a-toast-to-2026-new-years-eve-watch-nbc-live-online-free-1236411858/",
+    "source": "billboard",
+    "title": "Here’s Where to Watch ‘A Toast to 2026!’ Live Online for Free",
+    "url": "https://www.billboard.com/culture/product-recommendations/a-toast-to-2026-new-years-eve-watch-nbc-live-online-free-1236411858/",
+    "publishedAt": "2027-01-01T01:30:00.000Z",
+    "summary": "Hosted by Hoda Kotb and Jenna Bush Hager, you can livestream the New Year's Eve countdown TV special on Thursday, Dec. 31.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/music-news/chappell-roan-new-album-update-new-years-letter-1236415810/",
+    "source": "billboard",
+    "title": "Chappell Roan Reflects On ‘Worst Year of My Life,’ Gives Promising Update on New Album",
+    "url": "https://www.billboard.com/music/music-news/chappell-roan-new-album-update-new-years-letter-1236415810/",
+    "publishedAt": "2027-01-01T00:26:34.000Z",
+    "summary": "\"this is dramatic and I'm laughing as I type this,\" Roan wrote in a New Year's Eve email to fans.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/culture/product-recommendations/dick-clarks-new-years-rockin-eve-how-to-watch-online-free-2-1236414217/",
+    "source": "billboard",
+    "title": "How to Watch ‘Dick Clark’s New Year’s Rockin’ Eve’ for Free Online to See Lainey Wilson, RAYE, Ne-Yo & More",
+    "url": "https://www.billboard.com/culture/product-recommendations/dick-clarks-new-years-rockin-eve-how-to-watch-online-free-2-1236414217/",
+    "publishedAt": "2027-01-01T00:00:00.000Z",
+    "summary": "The annual event will air live on ABC on Thursday, Dec. 31, 2026, across several U.S. cities. If you don't have cable, we've found some workarounds to watch online for free.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/culture/product-recommendations/how-to-watch-nashville-new-years-eve-2026-2027-free-online-1236414631/",
+    "source": "billboard",
+    "title": "How to Watch ‘New Year’s Eve Live: Nashville’s Big Bash’ for Free Online to See Ella Langley, Keith Urban & More",
+    "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-nashville-new-years-eve-2026-2027-free-online-1236414631/",
+    "publishedAt": "2027-01-01T00:00:00.000Z",
+    "summary": "The annual event will air live from Nashville on Thursday, Dec. 31 at 7 p.m. CT/8 p.m. ET on CBS, but we found workarounds where you can watch it for free.",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/culture/product-recommendations/learn-new-language-international-music-shop-lessons-here-1236415731/",
+    "source": "billboard",
+    "title": "Rosetta Stone Is 20% Off: Grab the Deal and Learn a New Language to Sing Along to Your Favorite Latin and K-Pop Hits",
+    "url": "https://www.billboard.com/culture/product-recommendations/learn-new-language-international-music-shop-lessons-here-1236415731/",
+    "publishedAt": "2026-12-31T23:36:09.000Z",
+    "summary": "From Bad Bunny and Young Miko to K-pop and Kneecap, international artists are inspiring fans to learn new languages. Here's how to make language learning part of your 2027 New Year's resolutions.",
+    "image": null
+  },
+  {
     "id": "billboard-https://www.billboard.com/culture/product-recommendations/new-years-eve-live-anderson-cooper-andy-cohen-watch-free-1236411932/",
     "source": "billboard",
     "title": "‘New Year’s Eve Live with Anderson Cooper and Andy Cohen’ 2026: Here’s How to Watch Live Online Free",
@@ -36,42 +108,6 @@
     "image": null
   },
   {
-    "id": "billboard-https://www.billboard.com/lists/music-industry-deaths-2026-executives-songwriters-lost/",
-    "source": "billboard",
-    "title": "Music Executives & Other Behind-the-Scenes Players We Lost in 2026",
-    "url": "https://www.billboard.com/lists/music-industry-deaths-2026-executives-songwriters-lost/",
-    "publishedAt": "2026-12-31T21:22:28.000Z",
-    "summary": "From record label titans to beloved session musicians, the industry lost a wealth of talented people this year.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/culture/product-recommendations/nhl-winter-classic-2026-colorado-utah-watch-live-online-1236412473/",
-    "source": "billboard",
-    "title": "NHL Winter Classic 2026: Here’s Where to Watch Colorado Avalanche vs. Utah Mammoth Live Online Free",
-    "url": "https://www.billboard.com/culture/product-recommendations/nhl-winter-classic-2026-colorado-utah-watch-live-online-1236412473/",
-    "publishedAt": "2026-12-31T21:00:00.000Z",
-    "summary": "Livestream performances by Benson Boone and The Used during the outdoor hockey game on Thursday, Dec. 31 — watch online free.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/music-news/lana-del-rey-stove-youve-got-a-friend-albums-tracklists-1236415708/",
-    "source": "billboard",
-    "title": "Lana Del Rey Announces New Albums ‘Stove’ & ‘You’ve Got a Friend’: See the Tracklists",
-    "url": "https://www.billboard.com/music/music-news/lana-del-rey-stove-youve-got-a-friend-albums-tracklists-1236415708/",
-    "publishedAt": "2026-12-31T20:54:43.000Z",
-    "summary": "Both projects are slated for release this spring.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/music-news/the-5th-element-festival-canceled-puerto-rico-dance-music-1236415672/",
-    "source": "billboard",
-    "title": "The 5th Element Festival 2027 Canceled: ‘Moving Forward at This Time Would Compromise the Experience We Envisioned’",
-    "url": "https://www.billboard.com/music/music-news/the-5th-element-festival-canceled-puerto-rico-dance-music-1236415672/",
-    "publishedAt": "2026-12-31T20:23:19.000Z",
-    "summary": "The event's second edition was scheduled for Jan. 7-11 in San Juan, Puerto Rico.",
-    "image": null
-  },
-  {
     "id": "rolling-stone-https://www.rollingstone.com/music/music-news/lana-del-rey-stove-youve-got-friend-album-track-list-1235685876/",
     "source": "rolling-stone",
     "title": "Lana Del Rey Finally Announces Sister Albums ‘Stove’ and ‘You’ve Got a Friend’",
@@ -99,39 +135,12 @@
     "image": null
   },
   {
-    "id": "billboard-https://www.billboard.com/music/music-news/adela-new-song-nasty-dirty-gross-beyonce-inspired-video-1236415616/",
-    "source": "billboard",
-    "title": "ADÉLA Surprise Drops Song She ‘Used to Hate’ Along With Beyoncé-Inspired Music Video: Watch",
-    "url": "https://www.billboard.com/music/music-news/adela-new-song-nasty-dirty-gross-beyonce-inspired-video-1236415616/",
-    "publishedAt": "2026-12-31T19:34:16.000Z",
-    "summary": "The star has finally come around to fan-favorite track \"Nasty Dirty Gross.\"",
-    "image": null
-  },
-  {
     "id": "rolling-stone-https://www.rollingstone.com/music/music-news/nirvana-bassist-krist-novoselic-socialism-hipster-thing-1235685870/",
     "source": "rolling-stone",
     "title": "Nirvana Bassist Krist Novoselic Calls Socialism a ‘Hipster Thing’",
     "url": "https://www.rollingstone.com/music/music-news/nirvana-bassist-krist-novoselic-socialism-hipster-thing-1235685870/",
     "publishedAt": "2026-12-31T19:11:30.000Z",
     "summary": "\"It’s just these millennials, Generation Z,\" Novoselic, the son of Yugoslavian immigrants, says of resurgent political movement. \"They just don’t remember the Soviet Union\"",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/pro/k-pop-catalog-boom-beyond-music-stalled-sale-investment/",
-    "source": "billboard",
-    "title": "The K-Pop Catalog Boom’s New Phase: Stalled Beyond Music Sale & Fractional Investment Momentum",
-    "url": "https://www.billboard.com/pro/k-pop-catalog-boom-beyond-music-stalled-sale-investment/",
-    "publishedAt": "2026-12-31T19:03:58.000Z",
-    "summary": "The company's catalog includes songs by BTS, BLACKPINK, Adele and Dua Lipa.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/music/pop/madonna-confessions-ii-2026-year-end-recap-post-1236415589/",
-    "source": "billboard",
-    "title": "Madonna Reflects on ‘Confessions II’ Era in Star-Studded Year-End Recap: ‘I Burned 2026 to the Ground!’",
-    "url": "https://www.billboard.com/music/pop/madonna-confessions-ii-2026-year-end-recap-post-1236415589/",
-    "publishedAt": "2026-12-31T19:02:10.000Z",
-    "summary": "The Queen of Pop shared memorable moments alongside Sabrina Carpenter, Charli xcx and Kylie Minogue.",
     "image": null
   },
   {
@@ -249,15 +258,6 @@
     "url": "https://www.rollingstone.com/music/music-lists/best-collab-songs-of-2026-1235681903/",
     "publishedAt": "2026-12-31T14:53:47.000Z",
     "summary": "The year’s best musical team ups in pop, rap, rock, country, and more",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-features/phish-best-songs-readers-poll-rigged-1235685311/",
-    "source": "rolling-stone",
-    "title": "Remember Rolling Stone’s ‘Best Phish Songs’ Poll in 2014? It Was Rigged!",
-    "url": "https://www.rollingstone.com/music/music-features/phish-best-songs-readers-poll-rigged-1235685311/",
-    "publishedAt": "2026-12-31T14:30:00.000Z",
-    "summary": "How the long-retired \"Lushington\" became an unlikely Number One when we asked fans to rank the band's best over a decade ago",
     "image": null
   },
   {
@@ -486,21 +486,21 @@
     "image": null
   },
   {
-    "id": "uncut-https://www.uncut.co.uk/features/you-might-own-one-of-these-david-bowie-records-without-knowing-its-worth-a-fortune-157651/",
-    "source": "uncut",
-    "title": "You might own one of these David Bowie records without knowing it’s worth a fortune",
-    "url": "https://www.uncut.co.uk/features/you-might-own-one-of-these-david-bowie-records-without-knowing-its-worth-a-fortune-157651/",
-    "publishedAt": "2026-12-30T08:00:00.000Z",
-    "summary": "From rare pre-fame singles and unusual picture sleeves to overlooked '90s vinyl and coveted boxsets...",
-    "image": null
-  },
-  {
     "id": "nme-https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemt3OWlJdHhvLWNaOXFselAwRW1ia3o5dEdtOEpjNGV2YWRYNl9LdWpRM0toMzk3T2MtalM0QjFfM0JzUm1Bcjk2cUJVRjN1emFBWGdFVHFVejZaRHpkRHhtbUlTdWZOdmdZUDBQakZGTFhCUXNQOVBuRHQ4MFkxa3pUTFVtbFNUOVNaRTJmOG9FaGNHRG1vcFNQWFM1SWo5UHNPeHoyN0VEZWVULXMxV3BRZ1VfenJG?oc=5",
     "source": "nme",
     "title": "Nirvana’s Krist Novoselic speaks out against socialism: “They just don’t remember the Soviet Union” - NME",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemt3OWlJdHhvLWNaOXFselAwRW1ia3o5dEdtOEpjNGV2YWRYNl9LdWpRM0toMzk3T2MtalM0QjFfM0JzUm1Bcjk2cUJVRjN1emFBWGdFVHFVejZaRHpkRHhtbUlTdWZOdmdZUDBQakZGTFhCUXNQOVBuRHQ4MFkxa3pUTFVtbFNUOVNaRTJmOG9FaGNHRG1vcFNQWFM1SWo5UHNPeHoyN0VEZWVULXMxV3BRZ1VfenJG?oc=5",
     "publishedAt": "2026-12-30T08:00:00.000Z",
     "summary": "Nirvana’s Krist Novoselic speaks out against socialism: “They just don’t remember the Soviet Union” NME",
+    "image": null
+  },
+  {
+    "id": "uncut-https://www.uncut.co.uk/features/you-might-own-one-of-these-david-bowie-records-without-knowing-its-worth-a-fortune-157651/",
+    "source": "uncut",
+    "title": "You might own one of these David Bowie records without knowing it’s worth a fortune",
+    "url": "https://www.uncut.co.uk/features/you-might-own-one-of-these-david-bowie-records-without-knowing-its-worth-a-fortune-157651/",
+    "publishedAt": "2026-12-30T08:00:00.000Z",
+    "summary": "From rare pre-fame singles and unusual picture sleeves to overlooked '90s vinyl and coveted boxsets...",
     "image": null
   },
   {
