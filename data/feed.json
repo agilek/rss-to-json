@@ -1,5 +1,86 @@
 [
   {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289/",
+    "source": "rolling-stone",
+    "title": "Watch Carly Rae Jepsen Perform ‘GTA 6’ Hit ‘Run Away With Me’ for ‘New Year’s Rockin’ Eve’",
+    "url": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289/",
+    "publishedAt": "2027-01-01T14:11:52.000Z",
+    "summary": "The musician closes out a stellar year, releasing new album Day and Night and having an older song climb the charts",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/lists/27-number-27-billboard-hot-100-chart-hits-2027/",
+    "source": "billboard",
+    "title": "27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears, Beyoncé & More",
+    "url": "https://www.billboard.com/lists/27-number-27-billboard-hot-100-chart-hits-2027/",
+    "publishedAt": "2027-01-01T14:00:00.000Z",
+    "summary": "Rick Springfield, George Michael, Duffy and more have also charted enduring No. 27-peaking songs.",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-features/50-years-ago-genesis-wind-wuthering-tour-1235678488/",
+    "source": "rolling-stone",
+    "title": "50 Years Ago Today: Genesis Launch ‘Wind & Wuthering’ Tour and Unveil New Drummer",
+    "url": "https://www.rollingstone.com/music/music-features/50-years-ago-genesis-wind-wuthering-tour-1235678488/",
+    "publishedAt": "2027-01-01T14:00:00.000Z",
+    "summary": "The gig at London's Rainbow Theatre introduced Genesis fans to Chester Thompson, who had previously worked with Frank Zappa and Weather Report",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/lainey-wilson-performs-new-years-eve-2027-1235685638/",
+    "source": "rolling-stone",
+    "title": "Watch Lainey Wilson Ring in the New Year With ‘Just a Woman,’ ‘Ride All Night’",
+    "url": "https://www.rollingstone.com/music/music-news/lainey-wilson-performs-new-years-eve-2027-1235685638/",
+    "publishedAt": "2027-01-01T13:58:33.000Z",
+    "summary": "The country star headlined Dick Clark’s New Year’s Rockin’ Eve in New York's Times Square",
+    "image": null
+  },
+  {
+    "id": "uncut-https://www.uncut.co.uk/features/from-fontaines-d-c-to-madra-salach-inside-dublins-thriving-music-scene-157676/",
+    "source": "uncut",
+    "title": "From Fontaines D.C. to Madra Salach: inside Dublin’s thriving music scene",
+    "url": "https://www.uncut.co.uk/features/from-fontaines-d-c-to-madra-salach-inside-dublins-thriving-music-scene-157676/",
+    "publishedAt": "2027-01-01T08:00:00.000Z",
+    "summary": "A close-knit community of musicians is drawing on the city's folk traditions, punk energy and political history to create something new",
+    "image": null
+  },
+  {
+    "id": "uncut-https://www.uncut.co.uk/features/j-dilla-the-hip-hop-producer-who-taught-drummers-to-play-out-of-time-157674/",
+    "source": "uncut",
+    "title": "J Dilla: the hip-hop producer who taught drummers to play out of time",
+    "url": "https://www.uncut.co.uk/features/j-dilla-the-hip-hop-producer-who-taught-drummers-to-play-out-of-time-157674/",
+    "publishedAt": "2027-01-01T08:00:00.000Z",
+    "summary": "How a Detroit hip-hop producer transformed the drum machine into an instrument of extraordinary rhythmic invention",
+    "image": null
+  },
+  {
+    "id": "billboard-https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/",
+    "source": "billboard",
+    "title": "Alicia Keys Set to Host 2027 Grammys",
+    "url": "https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/",
+    "publishedAt": "2027-01-01T05:20:00.000Z",
+    "summary": "Keys will become the first woman to host Music’s Biggest Night three times.",
+    "image": null
+  },
+  {
+    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/",
+    "source": "rolling-stone",
+    "title": "Alicia Keys to Host 2027 Grammys",
+    "url": "https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/",
+    "publishedAt": "2027-01-01T05:20:00.000Z",
+    "summary": "Music's Biggest Night gig arrives during busy week that will see Keys perform during Super Bowl pregame and release new album Lovers Rose with husband Swizz Beatz",
+    "image": null
+  },
+  {
+    "id": "loudwire-https://loudwire.com/top-50-nu-metal-albums-of-all-time/",
+    "source": "loudwire",
+    "title": "Ranking The Top 50 Nu-Metal Albums of All Time",
+    "url": "https://loudwire.com/top-50-nu-metal-albums-of-all-time/",
+    "publishedAt": "2027-01-01T05:01:14.000Z",
+    "summary": "From Linkin Park to Limp Bizkit, the genre's best are all there. Continue reading…",
+    "image": null
+  },
+  {
     "id": "billboard-https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/",
     "source": "billboard",
     "title": "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73",
@@ -81,24 +162,6 @@
     "image": null
   },
   {
-    "id": "billboard-https://www.billboard.com/music/latin/shakira-thalia-chayanne-latin-artists-new-years-wishes-1236415757/",
-    "source": "billboard",
-    "title": "Shakira, Thalia, Chayanne and More Latin Artists Share Their Wishes for 2027",
-    "url": "https://www.billboard.com/music/latin/shakira-thalia-chayanne-latin-artists-new-years-wishes-1236415757/",
-    "publishedAt": "2026-12-31T22:55:40.000Z",
-    "summary": "Latin music stars are bidding farewell to 2026 with personal reflections, messages of gratitude and New Year’s resolutions.",
-    "image": null
-  },
-  {
-    "id": "billboard-https://www.billboard.com/culture/product-recommendations/nbc-100-the-countdown-how-to-watch-special-free-online-1236414814/",
-    "source": "billboard",
-    "title": "How to Watch ‘NBC 100: The Countdown’ for Free Online to See the Network’s Best Moments Over the Past 100 Years",
-    "url": "https://www.billboard.com/culture/product-recommendations/nbc-100-the-countdown-how-to-watch-special-free-online-1236414814/",
-    "publishedAt": "2026-12-31T22:00:00.000Z",
-    "summary": "Hosted by Savannah Guthrie and Craig Melvin, the New Year’s Eve event celebrates NBC’s 100th anniversary with a look back at the network’s most iconic broadcasting moments.",
-    "image": null
-  },
-  {
     "id": "rolling-stone-https://www.rollingstone.com/music/music-news/lana-del-rey-stove-details-youve-got-a-friend-single-1235685943/",
     "source": "rolling-stone",
     "title": "Lana Del Rey Details New ‘You’ve Got a Friend’ Single and Why It’s Her ‘Personal Favorite’",
@@ -171,39 +234,12 @@
     "image": null
   },
   {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/glorilla-indicted-felony-drug-charge-burglary-marijuana-1235685812/",
-    "source": "rolling-stone",
-    "title": "GloRilla Indicted on Felony Drug Charge After Cops Called to Catch Burglars Focused on Marijuana",
-    "url": "https://www.rollingstone.com/music/music-news/glorilla-indicted-felony-drug-charge-burglary-marijuana-1235685812/",
-    "publishedAt": "2026-12-31T17:49:00.000Z",
-    "summary": "The rapper's family members called police to report a home invasion, and police said they subsequently found nearly three pounds of marijuana in the primary bedroom when she wasn't home",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/atlanta-rapper-lil-tony-arrested-felony-murder-charges-1235685804/",
-    "source": "rolling-stone",
-    "title": "Atlanta Rapper Lil Tony Arrested on Felony Murder Charges",
-    "url": "https://www.rollingstone.com/music/music-news/atlanta-rapper-lil-tony-arrested-felony-murder-charges-1235685804/",
-    "publishedAt": "2026-12-31T17:23:17.000Z",
-    "summary": "The 22-year-old rapper born Tekai Key also faces aggravated assault and possession of a firearm during the commission of a felony in connection to deadly Atlanta shooting in June 2025",
-    "image": null
-  },
-  {
     "id": "pitchfork-https://pitchfork.com/story/groupers-liz-harris-surprise-releases-new-album-engine/",
     "source": "pitchfork",
     "title": "Grouper’s Liz Harris Surprise Releases New Album Engine",
     "url": "https://pitchfork.com/story/groupers-liz-harris-surprise-releases-new-album-engine/",
     "publishedAt": "2026-12-31T17:07:08.000Z",
     "summary": "Operating as Nivhek, the ambient musician puts on an auto mechanic’s jumpsuit for a collection of revs, vrooms, and clangs",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-news/adela-beyonce-nasty-dirty-gross-video-1235684617/",
-    "source": "rolling-stone",
-    "title": "Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video",
-    "url": "https://www.rollingstone.com/music/music-news/adela-beyonce-nasty-dirty-gross-video-1235684617/",
-    "publishedAt": "2026-12-31T17:01:47.000Z",
-    "summary": "\"Thank you for a crazy fucking year,\" the breakout pop star tells her fans",
     "image": null
   },
   {
@@ -249,15 +285,6 @@
     "url": "https://loudwire.com/best-metal-album-each-year-since-1970/",
     "publishedAt": "2026-12-31T15:00:24.000Z",
     "summary": "Over 50 years of metal's best! Continue reading…",
-    "image": null
-  },
-  {
-    "id": "rolling-stone-https://www.rollingstone.com/music/music-lists/best-collab-songs-of-2026-1235681903/",
-    "source": "rolling-stone",
-    "title": "The 21 Best Collab Songs of 2026",
-    "url": "https://www.rollingstone.com/music/music-lists/best-collab-songs-of-2026-1235681903/",
-    "publishedAt": "2026-12-31T14:53:47.000Z",
-    "summary": "The year’s best musical team ups in pop, rap, rock, country, and more",
     "image": null
   },
   {
@@ -477,21 +504,21 @@
     "image": null
   },
   {
-    "id": "uncut-https://www.uncut.co.uk/features/can-queen-bob-marley-and-pink-floyd-really-improve-your-health-heres-what-science-says-157664/",
-    "source": "uncut",
-    "title": "Can Queen, Bob Marley and Pink Floyd really improve your health? Here’s what science says",
-    "url": "https://www.uncut.co.uk/features/can-queen-bob-marley-and-pink-floyd-really-improve-your-health-heres-what-science-says-157664/",
-    "publishedAt": "2026-12-30T08:00:00.000Z",
-    "summary": "Researchers are discovering how music may help with stress, sleep and emotional wellbeing",
-    "image": null
-  },
-  {
     "id": "nme-https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemt3OWlJdHhvLWNaOXFselAwRW1ia3o5dEdtOEpjNGV2YWRYNl9LdWpRM0toMzk3T2MtalM0QjFfM0JzUm1Bcjk2cUJVRjN1emFBWGdFVHFVejZaRHpkRHhtbUlTdWZOdmdZUDBQakZGTFhCUXNQOVBuRHQ4MFkxa3pUTFVtbFNUOVNaRTJmOG9FaGNHRG1vcFNQWFM1SWo5UHNPeHoyN0VEZWVULXMxV3BRZ1VfenJG?oc=5",
     "source": "nme",
     "title": "Nirvana’s Krist Novoselic speaks out against socialism: “They just don’t remember the Soviet Union” - NME",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemt3OWlJdHhvLWNaOXFselAwRW1ia3o5dEdtOEpjNGV2YWRYNl9LdWpRM0toMzk3T2MtalM0QjFfM0JzUm1Bcjk2cUJVRjN1emFBWGdFVHFVejZaRHpkRHhtbUlTdWZOdmdZUDBQakZGTFhCUXNQOVBuRHQ4MFkxa3pUTFVtbFNUOVNaRTJmOG9FaGNHRG1vcFNQWFM1SWo5UHNPeHoyN0VEZWVULXMxV3BRZ1VfenJG?oc=5",
     "publishedAt": "2026-12-30T08:00:00.000Z",
     "summary": "Nirvana’s Krist Novoselic speaks out against socialism: “They just don’t remember the Soviet Union” NME",
+    "image": null
+  },
+  {
+    "id": "uncut-https://www.uncut.co.uk/features/can-queen-bob-marley-and-pink-floyd-really-improve-your-health-heres-what-science-says-157664/",
+    "source": "uncut",
+    "title": "Can Queen, Bob Marley and Pink Floyd really improve your health? Here’s what science says",
+    "url": "https://www.uncut.co.uk/features/can-queen-bob-marley-and-pink-floyd-really-improve-your-health-heres-what-science-says-157664/",
+    "publishedAt": "2026-12-30T08:00:00.000Z",
+    "summary": "Researchers are discovering how music may help with stress, sleep and emotional wellbeing",
     "image": null
   },
   {
@@ -594,39 +621,12 @@
     "image": null
   },
   {
-    "id": "loudwire-https://loudwire.com/metallica-las-vagas-sphere-residency-videos/",
-    "source": "loudwire",
-    "title": "Metallica Release Pro-Shot Videos of Songs From Sphere Residency",
-    "url": "https://loudwire.com/metallica-las-vagas-sphere-residency-videos/",
-    "publishedAt": "2026-12-28T21:29:56.000Z",
-    "summary": "Metallica is slowly releasing pro-shot videos from their Sphere shows. We chose the moments you have to see in each of the videos so far. Continue reading…",
-    "image": null
-  },
-  {
     "id": "pitchfork-https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
     "source": "pitchfork",
     "title": "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence",
     "url": "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
     "publishedAt": "2026-12-28T16:47:56.000Z",
     "summary": "Brittni Mealy, Future’s former longtime partner and the mother of his son, filed the lawsuit on Christmas Eve",
-    "image": null
-  },
-  {
-    "id": "uncut-https://www.uncut.co.uk/features/why-do-so-many-rock-stars-turn-to-meditation-157855/",
-    "source": "uncut",
-    "title": "Why do so many rock stars turn to meditation?",
-    "url": "https://www.uncut.co.uk/features/why-do-so-many-rock-stars-turn-to-meditation-157855/",
-    "publishedAt": "2026-12-28T08:00:00.000Z",
-    "summary": "From Paul McCartney to Metallica's Kirk Hammett, meditation is a way of life for many of music's biggest names",
-    "image": null
-  },
-  {
-    "id": "uncut-https://www.uncut.co.uk/features/the-father-and-son-duo-who-helped-jimi-hendrix-and-the-who-change-music-forever-157841/",
-    "source": "uncut",
-    "title": "The father-and-son duo who helped Jimi Hendrix and The Who change music forever",
-    "url": "https://www.uncut.co.uk/features/the-father-and-son-duo-who-helped-jimi-hendrix-and-the-who-change-music-forever-157841/",
-    "publishedAt": "2026-12-28T08:00:00.000Z",
-    "summary": "How Marshall amplifiers turned rock'n'roll up to eleven",
     "image": null
   },
   {
